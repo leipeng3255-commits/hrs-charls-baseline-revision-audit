@@ -1,0 +1,21 @@
+# {{title}}
+
+## Submission materials
+
+The journal-length and expanded manuscripts use the same verified result cache. Each has its own word count and bibliography. Box 1, six vector figures, three main tables, supplementary Tables S1–S8 and the STROBE/RECORD checklist accompany the main article. The title page includes the ethics determination and data-source acknowledgments. The numbered bibliography is supplied in BibTeX and RIS formats. See the manuscript for code availability. The Gateway correspondence is a draft for coordination with the data provider.
+
+## Software and data access
+
+The companion software release is `HRS_CHARLS_Revision_Audit_GitHub_Zenodo_v1.0.0.zip`. Extract it and follow its README. The synthetic test runs from the release directory with `bash run_all.sh --smoke-test`. It generates its own data and checks mortality and competing-risk estimates, paired household variance and the sum of directional contributions. The release includes standalone R and Stata examples for reconstructing baseline histories.
+
+To reproduce the figures, tables and manuscripts, authorized researchers can supply the matching private project cache and use `bash run_all.sh --from-cache`. A full reproduction uses the separately obtained study inputs, the file layout and checksums in `config/source_layout.json`, and `bash run_all.sh --full`. Both modes write to a fresh private workspace. See the public README for software requirements and configuration.
+
+Obtain the RAND HRS Longitudinal File 2022 V1 through the HRS data portal. Obtain original CHARLS data from the CHARLS data portal and the Version D release and creation-code documentation through Gateway to Global Aging Data. Applicable registration and access conditions are set by each provider. [HRS](https://hrsdata.isr.umich.edu/) · [CHARLS](https://charls.charlsdata.com/) · [Gateway](https://g2aging.org/harmonized-charls/creation-code)
+
+## Reference environment
+
+{{environment}}
+
+## License and citation
+
+The companion software is licensed under MIT. Documentation and aggregate tables use CC BY 4.0. The public package includes citation metadata, a versioned checksum inventory and aggregate validation records. {{code_availability}}

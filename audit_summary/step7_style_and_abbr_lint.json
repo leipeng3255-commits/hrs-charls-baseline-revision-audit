@@ -1,0 +1,233 @@
+{
+  "status": "PASS",
+  "files": [
+    "Manuscript_Main_IJE.md",
+    "Manuscript_Expanded_Review.md",
+    "Box1_checklist.md",
+    "Gateway_Dissemination_Bug_Note.md",
+    "STROBE_RECORD_Checklist.docx",
+    "Cover_Letter_EJE.docx",
+    "Cover_Letter_IJE.docx",
+    "Cover_Letter_JCE.docx",
+    "Supplementary_Tables_S1_to_S8.docx",
+    "Supplementary_Tables_S1_to_S8.xlsx"
+  ],
+  "supplement_labels": {
+    "status": "PASS",
+    "readable_covariates": 10,
+    "model_label_sheets": [
+      "S2 bootstrap",
+      "S3 estimates",
+      "S4 estimates"
+    ],
+    "imputation_note": "verified in Word and Excel"
+  },
+  "independent_units": {
+    "Manuscript_Main_IJE.md/Ethics": [],
+    "Manuscript_Main_IJE.md/Acknowledgments": [
+      "CHARLS",
+      "HRS",
+      "NIA"
+    ],
+    "Manuscript_Main_IJE.md/Abstract": [
+      "CHARLS",
+      "CI",
+      "HR",
+      "HRS",
+      "RHR",
+      "US",
+      "sHR"
+    ],
+    "Manuscript_Main_IJE.md/Main": [
+      "ADL",
+      "CES-D",
+      "CHARLS",
+      "CI",
+      "ELSA",
+      "FI",
+      "HR",
+      "HRS",
+      "IADL",
+      "KLoSA",
+      "MHAS",
+      "R-sHR",
+      "RECORD",
+      "RHR",
+      "SE",
+      "SHARE",
+      "STROBE",
+      "US",
+      "sHR"
+    ],
+    "Manuscript_Main_IJE.md/Declaration": [
+      "AI"
+    ],
+    "Manuscript_Main_IJE.md/Key Messages": [],
+    "Manuscript_Main_IJE.md/Box": [
+      "CHARLS",
+      "HRS"
+    ],
+    "Manuscript_Main_IJE.md/Figure 1": [
+      "CHARLS",
+      "CI",
+      "HRS",
+      "SD",
+      "US"
+    ],
+    "Manuscript_Main_IJE.md/Figure 2": [
+      "CHARLS",
+      "CI",
+      "HR",
+      "HRS",
+      "RHR",
+      "US"
+    ],
+    "Manuscript_Main_IJE.md/Figure 3": [
+      "ADL",
+      "CHARLS",
+      "CI",
+      "FI",
+      "HRS",
+      "IADL",
+      "R-sHR",
+      "US"
+    ],
+    "Manuscript_Main_IJE.md/Figure 4": [
+      "CHARLS",
+      "CI",
+      "DGM",
+      "HR",
+      "HRS",
+      "IQR",
+      "RHR",
+      "US"
+    ],
+    "Manuscript_Main_IJE.md/Figure S1": [
+      "ADL",
+      "CHARLS",
+      "HRS",
+      "IADL",
+      "US"
+    ],
+    "Manuscript_Main_IJE.md/Figure S2": [
+      "CHARLS",
+      "FI",
+      "HR",
+      "HRS",
+      "IQR",
+      "US"
+    ],
+    "Manuscript_Expanded_Review.md/Ethics": [],
+    "Manuscript_Expanded_Review.md/Acknowledgments": [
+      "CHARLS",
+      "HRS",
+      "NIA"
+    ],
+    "Manuscript_Expanded_Review.md/Abstract": [
+      "CHARLS",
+      "CI",
+      "HR",
+      "HRS",
+      "RHR",
+      "US",
+      "sHR"
+    ],
+    "Manuscript_Expanded_Review.md/Main": [
+      "ADL",
+      "CES-D",
+      "CHARLS",
+      "CI",
+      "ELSA",
+      "FI",
+      "HR",
+      "HRS",
+      "IADL",
+      "KLoSA",
+      "MHAS",
+      "R-sHR",
+      "RECORD",
+      "RHR",
+      "SE",
+      "SHARE",
+      "STROBE",
+      "US",
+      "sHR"
+    ],
+    "Manuscript_Expanded_Review.md/Declaration": [
+      "AI"
+    ],
+    "Manuscript_Expanded_Review.md/Key Messages": [],
+    "Manuscript_Expanded_Review.md/Box": [
+      "CHARLS",
+      "HRS"
+    ],
+    "Manuscript_Expanded_Review.md/Figure 1": [
+      "CHARLS",
+      "CI",
+      "HRS",
+      "SD",
+      "US"
+    ],
+    "Manuscript_Expanded_Review.md/Figure 2": [
+      "CHARLS",
+      "CI",
+      "HR",
+      "HRS",
+      "RHR",
+      "US"
+    ],
+    "Manuscript_Expanded_Review.md/Figure 3": [
+      "ADL",
+      "CHARLS",
+      "CI",
+      "FI",
+      "HRS",
+      "IADL",
+      "R-sHR",
+      "US"
+    ],
+    "Manuscript_Expanded_Review.md/Figure 4": [
+      "CHARLS",
+      "CI",
+      "DGM",
+      "HR",
+      "HRS",
+      "IQR",
+      "RHR",
+      "US"
+    ],
+    "Manuscript_Expanded_Review.md/Figure S1": [
+      "ADL",
+      "CHARLS",
+      "HRS",
+      "IADL",
+      "US"
+    ],
+    "Manuscript_Expanded_Review.md/Figure S2": [
+      "CHARLS",
+      "FI",
+      "HR",
+      "HRS",
+      "IQR",
+      "US"
+    ],
+    "Box1_checklist.md": [
+      "CHARLS",
+      "HRS"
+    ]
+  },
+  "remaining_fields": {
+    "blank_corresponding_emails": [],
+    "zenodo_doi": [],
+    "unresolved_citation_keys": [],
+    "verified_references": 12
+  },
+  "counts": {
+    "prohibited": 0,
+    "abbreviation": 0,
+    "defensive": 0,
+    "direction": 0,
+    "placeholder": 0
+  },
+  "violations": []
+}

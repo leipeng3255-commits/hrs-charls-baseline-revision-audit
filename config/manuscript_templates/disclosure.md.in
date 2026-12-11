@@ -1,0 +1,17 @@
+# Subject: Dyslipidemia updates in the archived Harmonized CHARLS Version D code
+
+Dear Gateway to Global Aging Data team,
+
+We would appreciate your review of a disease-specific coding rule in the archived Harmonized China Health and Retirement Longitudinal Study release. In H_CHARLS_D_do_file.do (SHA-256 {{do_hash}}), lines {{line0}}–{{line1}} and {{line2}}–{{line3}} refer to the cancer confirmation response when updating earlier dyslipidemia histories. Our reading of the questionnaire suggests that the corresponding dyslipidemia response was intended.
+
+Within those two sets of dyslipidemia updates, we tested the following substitutions while retaining the original eligibility, previous-response and prior-flag conditions:
+
+`W3: da007_w2_1_4_ → da007_w2_1_2_    |    W4: da010_w2_2_4_ → da010_w2_2_2_`
+
+We first reproduced the released histories, then compared decisions using the disease-matched responses. Across target waves, {{wrong}} distinct people had at least one erroneous update and {{missed}} had at least one missed update. These groups can overlap. The final dyslipidemia status changed for {{bugN}} people in Wave 1, {{bugW2}} in Wave 2, and {{bugW3}} in Wave 3.
+
+We are preparing a manuscript based on this release and plan to share our comparison with you before submission. Could you confirm the intended question mapping and tell us whether a later release or an erratum addresses it? We can provide the aggregate comparisons and a script that applies the substitutions to a working copy. We would welcome the opportunity to incorporate your clarification and cite the official release or correction.
+
+Sincerely,
+
+{{correspondence}}

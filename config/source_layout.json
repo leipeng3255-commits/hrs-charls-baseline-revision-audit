@@ -1,0 +1,154 @@
+{
+  "step1": [
+    {
+      "path": "00_isolated_raw/hrs/randhrs1992_2022v1.pdf",
+      "sha256": "94bb184087a17b16cdca39681bcfa66ac40b90f4ff6e871914425d7a280e1726",
+      "group": "HRS"
+    },
+    {
+      "path": "00_isolated_raw/hrs/stata_documentation/randhrs1992_2022v1.pdf",
+      "sha256": "c465f6886351e07e3e2271ce3ccc13caf3870c8ebcd30031e06f384099f81684",
+      "group": "HRS"
+    },
+    {
+      "path": "00_isolated_raw/hrs/randhrs1992_2022v1.dta",
+      "sha256": "9faf6db0092c2e66d1e199965c1595d183d24a9f26974e11b80bfdd94adff211",
+      "group": "HRS"
+    },
+    {
+      "path": "00_isolated_raw/h_charls/H_CHARLS_D_Data.dta",
+      "sha256": "ff3b35cd1e3f708485e21158f85e9ec49ea9e53200696d838380add51b85d18b",
+      "group": "H_CHARLS"
+    },
+    {
+      "path": "00_isolated_raw/h_charls/H_CHARLS_D_do_file.do",
+      "sha256": "4c441fbb250f6274a96f5e39f1b9c12045a0a6023223fbb18d3013a1926431bb",
+      "group": "H_CHARLS"
+    },
+    {
+      "path": "00_isolated_raw/h_charls/H_CHARLS_EOL_a.dta",
+      "sha256": "addb48a2e4d8217e4ff86b24bb383428aab0378ee14bb56b7d2e48b716811433",
+      "group": "H_CHARLS"
+    },
+    {
+      "path": "00_isolated_raw/charls2011/health_status_and_functioning.dta",
+      "sha256": "87bae0f7e75899ba3c844985aceaed42dd9e60483edbebc9c402d3cb866a810e",
+      "group": "W1"
+    },
+    {
+      "path": "00_isolated_raw/charls2011/demographic_background.dta",
+      "sha256": "46d94759c9596b8198237c9460af2dc0550d8ef93812575826cc33279271cac0",
+      "group": "W1"
+    }
+  ],
+  "step2": [
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W2_demographic_background.dta",
+      "sha256": "869274dbd0c868561bea99f8b26104ab17b65cd9336c427cd4c79c89aa945814"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W2_exit_interview.dta",
+      "sha256": "a458444a1ff37d76b0899cad4558bcab9fb380efbc507f5d5407e275418a9f0c"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W2_health_status_and_functioning.dta",
+      "sha256": "8d2f3d9b9e289e614b30d011939433b8f67044585301b7f763fa4865bd7c2efe"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W3_demographic_background.dta",
+      "sha256": "908707595240fa676544e1e26bebb50c13944df335571f5c2828e9663006578a"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W3_health_status_and_functioning.dta",
+      "sha256": "9e4dc760dd1363ba1f41d551e16fa3ae998de96d4d3796c88e95340c7c52ae5c"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W3_sample_infor.dta",
+      "sha256": "65a4026221f8cff0a86462602d4930c919faf335246a07eb8a3f509b998cbece"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W4_demographic_background.dta",
+      "sha256": "c71e0c9072888951f0db66e40c6d45b92822f75c2429f8820618550420ca073b"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W4_health_status_and_functioning.dta",
+      "sha256": "6141804bd9ad5eb7842b03c19f1b37184d574891c6bd7dc6832f3922db0166e4"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W4_insider.dta",
+      "sha256": "92dc0cd02e1e80c6283ad05914a93b550d131c9de47b5cee48fb4f3b44ce66c4"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W4_sample_infor.dta",
+      "sha256": "51b66c071f4bd58dc51f88d92a664466e0b0fd11493dd42f5beee624a5a8fd82"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W5_demographic_background.dta",
+      "sha256": "d047afea45dfc09bf99488845dff6228504a81375a6a0207a9f12f683471005a"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W5_exit_module.dta",
+      "sha256": "ec9c6102886e34c0883fbde364cfae48556127fd1a97618caca3418184521b0a"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W5_health_status_and_functioning.dta",
+      "sha256": "80e8c473f4f3d587b9b9afc676b3be353ee96c4b9d14c95e699d1f94c075584e"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W5_sample_infor.dta",
+      "sha256": "eecb8139bd3b13f4659d1e56a614386f65ffdda025ec6809382913729cef6552"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2021_cognition_depression.dta",
+      "sha256": "cdb85ecee0778253602b9a649cb52ecd25d6b00708920e4690e3a3f7a0042011"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2021_demographics.dta",
+      "sha256": "09f0d3de12238b4946d64d416374cdbbc35469fa30e52408f87df129f7076833"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2021_health_status_and_functioning.dta",
+      "sha256": "4dbad100eae2044f70045efc36fa4e33f268af706b0e10cfc20e2612765d54c5"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2021_informant.dta",
+      "sha256": "fb3233998263d14413ec558a7948a455f26cac25d185d1dbec6e1324601aef34"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2022_cognition_depression.dta",
+      "sha256": "809004aa81e4623cd9a5b9e4a0ea626d89b9477d088a507f0cb1f5af10d974ff"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2022_demographics.dta",
+      "sha256": "965d0d77a0d1be44061cd1b27160219d73dc09efd3a2e67dcbfceedb09dc0f05"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2022_health_status_and_functioning.dta",
+      "sha256": "54d7979569b65a34c105205b486efb53333eb8a6f866fc9b1dbddd816cc6705c"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2022_informant.dta",
+      "sha256": "fb0d4686cc1f77a26dc30e9b57e541140558a8c7170aed6af076cf0ad3e21a27"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2023_cognition_depression.dta",
+      "sha256": "7f7eb76126da36896c0103c35f9f6928c9c341c20cd378e3446bb44daecbf794"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2023_demographics.dta",
+      "sha256": "6c3da34a4d3b2d7d1376a8f0c95eb13e5cf3644f872cfff6657054ae9d6322ad"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2023_health_status_and_functioning.dta",
+      "sha256": "c01c047806aff14eae61142de5a64a77ab4eea574ad3bc724ca03231fe68e5c9"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2023_informant.dta",
+      "sha256": "801b4eb4d066b5ebb220d390c4fb2c256b368b6c64d4415b76c37493cae1f5b5"
+    },
+    {
+      "path": "00_isolated_raw/charls_raw_tables/W6_2023_sample_infor.dta",
+      "sha256": "2207b65961dc7a7e467bea59c1073d2d58ab77fcacdcbab0c5c58cc9f22b7ac7"
+    }
+  ]
+}

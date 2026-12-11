@@ -1,0 +1,58 @@
+{
+  "title": "Retrospective Revision of Baseline Chronic Diseases Using Future Waves Distorts Mortality and Disability Risk Estimates: A Cross-National Methodological Audit of RAND HRS and Harmonized CHARLS",
+  "running_title": "Future revisions of baseline disease history",
+  "authors": [
+    {
+      "given": "Lei",
+      "family": "Peng",
+      "affiliation": "1"
+    },
+    {
+      "given": "Xinxin",
+      "family": "Liu",
+      "affiliation": "1"
+    },
+    {
+      "given": "Wanrong",
+      "family": "Li",
+      "affiliation": "1"
+    },
+    {
+      "given": "Fang",
+      "family": "Zhao",
+      "affiliation": "1"
+    },
+    {
+      "given": "Xingtao",
+      "family": "Zhang",
+      "affiliation": "1"
+    },
+    {
+      "given": "Jun",
+      "family": "Chen",
+      "affiliation": "1",
+      "email": "cj998001@163.com"
+    },
+    {
+      "given": "Zhiguo",
+      "family": "Guo",
+      "affiliation": "2",
+      "email": "zhigg0268@sina.com"
+    }
+  ],
+  "affiliations": {
+    "1": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China",
+    "2": "Suzhou Municipal Hospital of Anhui Province, Suzhou 234000, Anhui, China"
+  },
+  "funding": "This work was supported by the Natural Science Key Project of the Education Department of Anhui Province (Grant No. 2024AH051807), the Doctoral Scientific Research Foundation of Suzhou University (Grant No. 2021BSK021), the National College Students' Innovation and Entrepreneurship Training Program (Grant No. 202610379020), the Provincial College Students' Innovation and Entrepreneurship Training Program (Grant No. S202610379082), and the Anhui Provincial Health Science and Technology Project (Grant No. AHWJ2024Aa20059). The funders had no role in the study design, data analysis, interpretation, manuscript preparation, or decision to submit the article for publication.",
+  "acknowledgments": "The University of Michigan conducts the Health and Retirement Study (HRS) with funding from the National Institute on Aging (NIA) under grants U01AG009740 and R01AG073289. The RAND Center for the Study of Aging developed the RAND HRS Longitudinal File 2022 (V1) with funding from the NIA and the Social Security Administration. At Peking University, the National School of Development directed the baseline China Health and Retirement Longitudinal Study (CHARLS), and the Institute for Social Science Survey ran it. Peking University, the National Natural Science Foundation of China, the NIA, and the World Bank supported CHARLS. We used the Harmonized CHARLS dataset, codebook, and creation code (Version D, June 2021) from the Gateway to Global Aging Data (https://g2aging.org/). NIA grants R01 AG030153, RC2 AG036619, and R03 AG043052 supported this work by the Gateway. We thank the participants, interviewers, and data curation teams of both studies.",
+  "ethics": "The original Health and Retirement Study was approved by the Institutional Review Board at the University of Michigan, and the China Health and Retirement Longitudinal Study was approved by the Biomedical Ethics Review Committee of Peking University. Participants provided informed consent in each parent study. Because this secondary methodological analysis used only publicly available, de-identified data, it was granted an exemption from institutional ethics review by Suzhou University (Suzhou, Anhui, China).",
+  "conflicts": "The authors declare no competing interests.",
+  "contributions": "Lei Peng: Conceptualization, Methodology, Writing – original draft, Funding acquisition. Xinxin Liu: Data curation, Formal analysis. Wanrong Li: Software. Fang Zhao: Validation, Writing – review & editing. Xingtao Zhang: Investigation, Software, Visualization. Jun Chen: Data curation, Supervision, Writing – review & editing. Zhiguo Guo: Supervision, Visualization, Writing – review & editing. All authors reviewed and approved the final manuscript.",
+  "code_availability": "Software and synthetic tests are available at https://github.com/leipeng3255-commits/hrs-charls-baseline-revision-audit/releases/tag/v1.0.0 and https://doi.org/10.5281/zenodo.25084884.",
+  "keywords": "longitudinal surveys; information bias; survival analysis; competing risks; chronic disease; data harmonization",
+  "ai_declaration": "OpenAI Codex assisted with code, figure preparation, numerical checks, and manuscript drafting. The authors independently reviewed the code, results, figures, and manuscript and take full responsibility for the accuracy and integrity of the work.",
+  "repository_url": "https://github.com/leipeng3255-commits/hrs-charls-baseline-revision-audit",
+  "zenodo_doi": "10.5281/zenodo.25084884",
+  "release_tag": "v1.0.0"
+}

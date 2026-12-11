@@ -1,0 +1,5 @@
+{
+  "raw": "../private-inputs/isolated",
+  "cache": "../private-inputs/frozen-project",
+  "workdir": "../private-work"
+}

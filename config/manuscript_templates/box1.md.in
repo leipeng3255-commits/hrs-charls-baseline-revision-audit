@@ -1,0 +1,51 @@
+# Box 1. Practical checklist for prospective analyses of harmonized aging cohorts
+
+Apply the checklist to the specific release of the Health and Retirement Study (HRS), the China Health and Retirement Longitudinal Study (CHARLS), or another longitudinal survey used in the analysis.
+
+## 1. Set the baseline interview date.
+
+**Pitfall.** A later interview can change the diagnosis attached to the baseline visit.
+
+**Action.** Save the disease history available when follow-up began.
+
+**Variables or code.** In RAND HRS, pair r{w}{cond}e with its same-wave flag r{w}{cond}f. In CHARLS, retain the raw baseline da007_* answers.
+
+## 2. Keep participants who later disputed a diagnosis.
+
+**Pitfall.** A later dispute identifies people who survived and completed another interview.
+
+**Action.** Retain these participants in the primary analysis.
+
+**Variables or code.** Compare a separate exclusion analysis with the full prospective cohort, accounting for the people and households common to both estimates.
+
+## 3. Record changes in both directions.
+
+**Pitfall.** Changes in opposite directions can produce a small net difference.
+
+**Action.** Tabulate changes from an initial “no” to “yes” (backfill) and from an initial “yes” to “no” (denial), with a denominator for each.
+
+**Variables or code.** Verify the meaning of each flag for the disease, wave, and release under study.
+
+## 4. Examine early events and competing death.
+
+**Pitfall.** A death before the next interview prevents a later correction and the observation of subsequent disability.
+
+**Action.** Compare early and late follow-up periods and distinguish first disability from death before disability.
+
+**Variables or code.** Compare subdistribution and cause-specific hazard estimates on the same baseline risk set.
+
+## 5. Record when each answer became available.
+
+**Pitfall.** A revised diagnosis and a history accumulated through baseline can have different dates of ascertainment.
+
+**Action.** Save the source item, response date, and missing-value meaning.
+
+**Variables or code.** Retain the original answer, reconstructed baseline status, cumulative history through baseline, and revised status for each release.
+
+## 6. Verify the released coding rules.
+
+**Pitfall.** An update for one disease can accidentally refer to a question about another.
+
+**Action.** Reproduce the released values before testing a correction.
+
+**Variables or code.** Document the source lines, count erroneous and missed updates separately, and report changes in final status for each wave.

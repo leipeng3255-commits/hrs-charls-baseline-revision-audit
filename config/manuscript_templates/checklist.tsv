@@ -1,0 +1,47 @@
+STROBE 1a	Design in title or abstract	Title page and Abstract, Methods. Secondary longitudinal cohort audit.
+STROBE 1b	Balanced summary	Abstract, Background through Conclusions. Detailed paired estimates appear in Table 2.
+STROBE 2	Scientific rationale	Introduction, dependent interviewing and future information.
+STROBE 3	Objectives	Introduction, final paragraph on frequency, association changes and mechanisms.
+STROBE 4	Design	Methods, Design and participants. Figure S1 shows the three baseline cohorts.
+STROBE 5	Setting and dates	Abstract, Methods, and Figure S1. Table 2 distinguishes the two Chinese mortality windows.
+STROBE 6a	Eligibility, selection and follow-up	Methods, Design and participants and Outcomes and follow-up. Figure S1 gives cohort flow. Disease-specific counts appear in Tables S3 and S4.
+STROBE 6b	Matching	Not applicable. The paired comparison uses the same participants under alternative exposure definitions. No matched controls were sampled.
+STROBE 7	Variables	Methods, Exposure reconstruction, Outcomes and follow-up, and Adjustment and paired inference. Table S1 documents frailty items.
+STROBE 8	Measurement and comparability	Methods, Exposure reconstruction and Outcomes and follow-up. Figure 2 and Table S8 distinguish the two Chinese coding rules.
+STROBE 9	Bias	Methods, Mechanism and sensitivity analyses. Figures 3, 4 and S2 address competing events, follow-up timing and selection.
+STROBE 10	Study size	Methods, Design and participants. All eligible records in the named releases were considered. Figure S1 gives the resulting numbers.
+STROBE 11	Quantitative variables	Methods, Outcomes and follow-up and Adjustment and paired inference. Table 1 gives summaries and the frailty threshold. Table S1 gives scoring.
+STROBE 12a	Statistical methods and adjustment	Methods, Adjustment and paired inference. Tables S3 and S4 give unadjusted and adjusted fits.
+STROBE 12b	Subgroups and interactions	Methods, Mechanism and sensitivity analyses. Table 3D and Table S8 cover demographic interactions.
+STROBE 12c	Missing data	Methods, Adjustment and paired inference. Tables S1 and S2 document frailty item missingness and imputation diagnostics.
+STROBE 12d	Loss to follow-up	Methods, Outcomes and follow-up. Figure S1, Table 3 and Discussion, limitations, describe observation windows, censoring and unknown proxy status.
+STROBE 12e	Sensitivity analyses	Methods, Mechanism and sensitivity analyses. Figure S2 and Tables 3 and S8.
+STROBE 13a	Participant numbers at stages	Figure S1, Table 1 and Tables S3–S4 give eligible cohorts and disease-specific denominators.
+STROBE 13b	Reasons for exclusion	Figure S1 and Methods, Design and participants. Additional endpoint restrictions appear in Outcomes and follow-up.
+STROBE 13c	Flow diagram	Figure S1.
+STROBE 14a	Participant characteristics	Table 1, by baseline cohort and type of revision.
+STROBE 14b	Number missing by variable	Table 1 observed denominators and Table S1 missingness. Item-specific analytic covariate counts are additionally available in the aggregate covariate-missingness audit.
+STROBE 14c	Follow-up duration	Table 1 follow-up interviews, Figure S1 and Table 2 cohort window labels. Calendar windows and interview counts describe different aspects of follow-up.
+STROBE 15	Outcome events	Results, Mortality contrasts and cancellation. Disease- and outcome-specific events appear in Tables S3 and S4.
+STROBE 16a	Estimates, adjustment and precision	Table 2 and Tables S3–S4. Methods, Adjustment and paired inference, defines the estimands and covariates.
+STROBE 16b	Category boundaries	Table 1 and Methods, Outcomes and follow-up. Table S1 gives the observed-item rule and Table S8 the threshold sensitivity.
+STROBE 16c	Absolute risks where appropriate	Primary estimand is a paired ratio of hazard ratios. Absolute prognosis was outside scope. Table 2 and Tables S3–S4 give event counts for context.
+STROBE 17	Other analyses	Figures 3–4 and S2, Tables S5–S8. Results, Timing, release depth, and simulation, and Robustness and code audit.
+STROBE 18	Key findings	Abstract, Results and Conclusions. Discussion, opening paragraph.
+STROBE 19	Limitations	Discussion, limitations. Figures 4 and S2 and Table S7 document calibration limits and the restricted proxy subset.
+STROBE 20	Interpretation	Discussion, interpretation of disease-history revisions, competing events and exclusion of participants who later disputed a diagnosis.
+STROBE 21	Generalizability	Discussion, recommendations for data users and maintainers. Box 1 identifies release-specific checks before transfer to another cohort.
+STROBE 22	Funding and funder role	Title page, Funding. Five awards are listed, with a statement of the funders’ role.
+RECORD 1.1	Type and name of data	Title, Abstract and Methods, Design and participants, identify the two harmonized longitudinal surveys.
+RECORD 1.2	Region and time frame	Abstract, Methods. Figure S1 and Table 2 show countries and calendar windows.
+RECORD 1.3	Database linkage	Methods, Design and participants. Within-study wave linkage only. No external registry or cross-country identity linkage.
+RECORD 6.1	Study population algorithms	Methods, Design and participants. Figure S1, Tables S3–S4 and the accompanying extraction scripts.
+RECORD 6.2	Selection algorithm validation	Methods, Exposure reconstruction, and Table S8 report the source replay. No independent clinical validation of case status was available.
+RECORD 6.3	Flow of linked records	Figure S1 gives the analytic flow. No external administrative linkage. Details of deterministic within-study ID processing are supplied in the extraction example.
+RECORD 7.1	Variable codes and algorithms	Methods, Exposure reconstruction and Outcomes and follow-up. Box 1, Tables S1 and S8 and the source-level disclosure.
+RECORD 12.1	Access to underlying data	Data availability statement and archive README. Source data are obtained under each study's access arrangements.
+RECORD 12.2	Cleaning and preparation	Methods, Exposure reconstruction and Adjustment and paired inference. Table S8, the frozen codebook and reproducible extraction scripts.
+RECORD 12.3	Linkage method and quality	Methods, Design and participants. Deterministic within-survey identifiers. The CHARLS extraction script checks identifier structure and uniqueness. Statistical linkage to third-party records was outside scope.
+RECORD 13.1	Selection from source databases	Figure S1 and Methods, Design and participants; Table 1 and Tables S3–S4 distinguish the overall and disease-specific denominators.
+RECORD 19.1	Consequences of secondary data use	Discussion, limitations, and Figures 4 and S2. Survey self-report, revision opportunities, incomplete proxy data and source changes affect interpretation.
+RECORD 22.1	Access to code, data and protocol	Data and code availability statements, Box 1 and README_ZENODO.md. The Zenodo DOI is pending.

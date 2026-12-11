@@ -1,0 +1,320 @@
+{
+ "scope": "基线应答者全表；以 analysis50 筛选主分析，CHARLS analysis45 筛选中国扩展分支。月份用 12×年+月，随访为相对基线月。缺失保留 NA，右删失 R=+Inf。",
+ "diseases": {
+  "hibp": 1,
+  "dyslip": 2,
+  "diab": 3,
+  "cancr": 4,
+  "lung": 5,
+  "liver": 6,
+  "heart": 7,
+  "strok": 8,
+  "kidney": 9,
+  "digest": 10,
+  "psych": 11,
+  "memry": 12,
+  "arthr": 13,
+  "asthma": 14
+ },
+ "shared": [
+  "hibp",
+  "diab",
+  "heart",
+  "strok",
+  "lung",
+  "arthr",
+  "cancr",
+  "psych"
+ ],
+ "HRS_special": {
+  "W4/W7/W8": "memry",
+  "W10": "alzhe/demen；基线无 f 列，无法独立识别未来对该记忆病种的改写"
+ },
+ "exposures": {
+  "x_raw": "W1 da007 的1/2转1/0",
+  "x_harm": "对应官方基线 e",
+  "x_pre": "f=6 回置1；f=5 回置缺失；否则 e",
+  "x_prosp_cum": "T0及以前原答0/4为阴性，1/3/.y为阳性并向前累积；卒中2、W4心脏6也为阳性；Alzheimer 7为阴性，demen .s且同波alzhe=1为阳性。",
+  "x_01_only/x_10_only": "基于原答仅施加指定方向的成对二元改写",
+  "x_excl": "二元前后相等时保留，争议或任一端缺失记缺失",
+  "x_harm_k1/k2/k3": "分别在W2/W3/W4重放完成后读取W1状态",
+  "x_harm_bugfixed": "仅替换指定更新分支对癌症复核题的引用，其他代码次序相同",
+  "dispute_trigger_lag_k": "锚点后首次 f=3 或原答3/4/5，k≤9；trigger_count 记录所有候选；first_trigger_all 含k>9；候选不能唯一归因时见审计",
+  "up/down": "疾病的前答与后答均有值时定义；前答阴性/阳性为方向率分母；总率以全部可配对人为分母"
+ },
+ "mortality": {
+  "death": "官方窗口内确认死亡=1，末次存活删失=0；剔除基线前死亡及无基线月。HRS截至W16，CHARLS截至W4",
+  "death_ext": "中国另纳入W5/W6样本名册及可用阳历Exit资料，截止W6",
+  "L/R": "相对实际基线访谈月。精确月 L=R；未知死亡月取最后确认存活访谈至第一次死亡报告。报告月缺失时 R 使用该波中位访谈月，R_strict 使用波末作为保守上界；已知死亡年份可收窄上界。",
+  "followup_exact": "确切死亡月或存活者末访月；仅知区间者缺失",
+  "followup_mid": "死亡区间中点或存活者末访；不可当作精确事件月。",
+  "seg_0/24/72": "分段在险人月与精确死亡归段；区间死亡留空",
+  "_ext": "CHARLS 延展至 W6 的同口径列。死亡标志不等同于死因。"
+ },
+ "FI": {
+  "items": [
+   {
+    "item": "dressa",
+    "zh": "穿衣",
+    "HRS": "r{w}dressa",
+    "CHARLS": "r{w}dressa",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "batha",
+    "zh": "洗澡",
+    "HRS": "r{w}batha",
+    "CHARLS": "r{w}batha",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "eata",
+    "zh": "吃饭",
+    "HRS": "r{w}eata",
+    "CHARLS": "r{w}eata",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "beda",
+    "zh": "上下床",
+    "HRS": "r{w}beda",
+    "CHARLS": "r{w}beda",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "toilta",
+    "zh": "如厕",
+    "HRS": "r{w}toilta",
+    "CHARLS": "r{w}toilta",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "moneya",
+    "zh": "管钱",
+    "HRS": "r{w}moneya",
+    "CHARLS": "r{w}moneya",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "medsa",
+    "zh": "服药",
+    "HRS": "r{w}medsa",
+    "CHARLS": "r{w}medsa",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "shopa",
+    "zh": "购物",
+    "HRS": "r{w}shopa",
+    "CHARLS": "r{w}shopa",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "mealsa",
+    "zh": "做热饭",
+    "HRS": "r{w}mealsa",
+    "CHARLS": "r{w}mealsa",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "walksa",
+    "zh": "走较长距离",
+    "HRS": "r{w}walksa",
+    "CHARLS": "r{w}walk1kma",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5–6 缺少等价题。两国步行题距离近似，提重物题为10磅/10斤。"
+   },
+   {
+    "item": "walk1a",
+    "zh": "走短距离",
+    "HRS": "r{w}walk1a",
+    "CHARLS": "r{w}walk100a",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5–6 缺少等价题。两国步行题距离近似，提重物题为10磅/10斤。"
+   },
+   {
+    "item": "chaira",
+    "zh": "从椅子起立",
+    "HRS": "r{w}chaira",
+    "CHARLS": "r{w}chaira",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5–6 缺少等价题。两国步行题距离近似，提重物题为10磅/10斤。"
+   },
+   {
+    "item": "lifta",
+    "zh": "提重物",
+    "HRS": "r{w}lifta",
+    "CHARLS": "r{w}lifta",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5–6 缺少等价题。两国步行题距离近似，提重物题为10磅/10斤。"
+   },
+   {
+    "item": "depres",
+    "zh": "感到抑郁",
+    "HRS": "r{w}depres",
+    "CHARLS": "r{w}depresl",
+    "deficit_rule": "HRS 是=1，CHARLS 至少每周3天=1；愉快反向",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "effort",
+    "zh": "做事费力",
+    "HRS": "r{w}effort",
+    "CHARLS": "r{w}effortl",
+    "deficit_rule": "HRS 是=1，CHARLS 至少每周3天=1；愉快反向",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "sleepr",
+    "zh": "睡眠不安",
+    "HRS": "r{w}sleepr",
+    "CHARLS": "r{w}sleeprl",
+    "deficit_rule": "HRS 是=1，CHARLS 至少每周3天=1；愉快反向",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "whappy",
+    "zh": "愉快感低",
+    "HRS": "r{w}whappy",
+    "CHARLS": "r{w}whappyl",
+    "deficit_rule": "HRS 是=1，CHARLS 至少每周3天=1；愉快反向",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "flone",
+    "zh": "孤独",
+    "HRS": "r{w}flone",
+    "CHARLS": "r{w}flonel",
+    "deficit_rule": "HRS 是=1，CHARLS 至少每周3天=1；愉快反向",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "going",
+    "zh": "打不起精神",
+    "HRS": "r{w}going",
+    "CHARLS": "r{w}goingl",
+    "deficit_rule": "HRS 是=1，CHARLS 至少每周3天=1；愉快反向",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "shlt",
+    "zh": "自评健康",
+    "HRS": "r{w}shlt",
+    "CHARLS": "r{w}shlt",
+    "deficit_rule": "一般或差=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "imrc",
+    "zh": "即刻回忆",
+    "HRS": "r{w}imrc",
+    "CHARLS": "r{w}imrc",
+    "deficit_rule": "10词中答对≤3个=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "dlrc",
+    "zh": "延迟回忆",
+    "HRS": "r{w}dlrc",
+    "CHARLS": "r{w}dlrc",
+    "deficit_rule": "10词中答对≤3个=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "mo",
+    "zh": "月份定向",
+    "HRS": "r{w}mo",
+    "CHARLS": "r{w}mo",
+    "deficit_rule": "定向回答错误=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "yr",
+    "zh": "年份定向",
+    "HRS": "r{w}yr",
+    "CHARLS": "r{w}yr",
+    "deficit_rule": "定向回答错误=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "slfmem",
+    "zh": "自评记忆",
+    "HRS": "r{w}slfmem",
+    "CHARLS": "r{w}slfmem",
+    "deficit_rule": "一般或差=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "ser7",
+    "zh": "连减七",
+    "HRS": "r{w}ser7",
+    "CHARLS": "r{w}ser7",
+    "deficit_rule": "5次减法中正确≤2次=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "phonea",
+    "zh": "打电话",
+    "HRS": "r{w}phonea",
+    "CHARLS": "W1 未采集；W2–4 db035；W5–6 db018",
+    "deficit_rule": "有困难或不能完成=1；拒答和不适用缺失",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "eyefr",
+    "zh": "远视力",
+    "HRS": "r{w}eyefr",
+    "CHARLS": "W1–4 da033；W5 未采集；W6 da057",
+    "deficit_rule": "一般或差=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "eyenr",
+    "zh": "近视力",
+    "HRS": "r{w}eyenr",
+    "CHARLS": "W1–4 da034；W5 未采集；W6 da058",
+    "deficit_rule": "一般或差=1",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   },
+   {
+    "item": "personal_help",
+    "zh": "生活自理需帮助",
+    "HRS": "r{w}dressh/bathh/eath/bedh/toilth（对应无困难记0）",
+    "CHARLS": "W1–4 db010–014；W5–6 db001/003/005/007/009 的 3/4",
+    "deficit_rule": "五项基础 ADL 中至少一项需人帮助或不能完成=1；无阳性时要求五项有效",
+    "note": "W5/W6 原始题按各年标签重编码。"
+   }
+  ],
+  "score": "30 个二元非诊断条目等权。单波至少24项有效；分数=缺陷数/有效数，≥0.25为衰弱。生活自理需帮助为严重程度条目，与五项ADL相关。",
+  "raw_followup": "W5与W6使用健康和认知原表。W5单词回忆采用第一次试测及延迟回忆；W6采用xscorewr/xscoredr；W5/W6 CESD十项要求全有效，反向希望及愉快。各版定向题按当年正确/错误标签。"
+ },
+ "incident": "基线该结局阴性进入风险集。最后阴性至首次阳性；竞争死亡沿用死亡区间，未发病存活者在末次有效评估右删失。首次应答波次见first_*。event_*取0删失、1新发、2先死亡。ADL五项；IADL采用四项共同基线题。HRS CESD≥3/4，CHARLS CESD≥10/12。",
+ "covariates": {
+  "age/female": "基线访谈年龄（岁）；女性1，男性0",
+  "education": "1 高中以下；2 高中/中专（HRS含GED）；3 大专及以上（HRS含some college）",
+  "married": "mstat=1/3，配偶分居及其他=0",
+  "cognition": "tr20 即刻+延迟回忆0–20，模型按各主队列均值及样本SD标准化",
+  "poor_health": "基线自评一般或差",
+  "multimorbidity": "≥2项原始/前瞻共享病=1；缺失足以改变分类时保留NA",
+  "proxy": "HRS 完全/部分代理均为1，死后访谈剔除；中国W1 raw proxy，W2–4 db032=4，其余有效1–3=0；W3优先显式proxy，W5 proxy_5及W6 dproxy。模块定义有差异。",
+  "ever_proxy_switch": "至少两个有效存活访谈状态，既观察到本人又观察到代理=1",
+  "followup_waves": "基线之后有存活访谈月的波数，CHARLS 主分析截止W4",
+  "drink": "HRS 基线 r{w}drink（饮酒报告）；CHARLS drinkev（曾饮酒），时间定义不同",
+  "drink_ever": "中国基线曾饮酒；HRS 截至锚点历波有过肯定报告，全部缺失仍为NA，只有已观察否定则为0。",
+  "smoke_ever": "smokev",
+  "bmi": "HRS 自报bmi；中国测量mbmi",
+  "weight": "HRS wtresp；CHARLS wtrespb",
+  "design": "HRS raestrat + raehsamp 半样本及hhid；中国 communityID、householdID，发布文件无确认设计分层，strata 留空",
+  "race/rural_community/hukou": "HRS raracem；中国 h1rural 与 r1hukou，原发布编码"
+ },
+ "models": "未加权完整病例。个体为独立单位，GLM 对数Poisson及logit二项，HC0三明治方差。M1为9个基线回归系数；M2增加随访波数及代理切换。教育参照高中以下，其他二元项参照0。观察机会与结局共同形成，按条件关联解释。"
+}

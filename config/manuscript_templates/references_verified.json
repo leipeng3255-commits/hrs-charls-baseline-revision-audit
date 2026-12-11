@@ -1,0 +1,292 @@
+{
+  "HRS_PROFILE": {
+    "key": "HRS_PROFILE",
+    "kind": "article",
+    "title": "Cohort Profile: the Health and Retirement Study (HRS)",
+    "doi": "10.1093/ije/dyu067",
+    "url": "https://doi.org/10.1093/ije/dyu067",
+    "authors": [
+      "Sonnega, Amanda",
+      "Faul, Jessica D",
+      "Ofstedal, Mary Beth",
+      "Langa, Kenneth M",
+      "Phillips, John W R",
+      "Weir, David R"
+    ],
+    "year": "2014",
+    "publisher": "Oxford University Press (OUP)",
+    "short_authors": [
+      "Sonnega A",
+      "Faul JD",
+      "Ofstedal MB",
+      "Langa KM",
+      "Phillips JW",
+      "Weir DR"
+    ],
+    "journal": "Int J Epidemiol",
+    "volume": "43",
+    "issue": "2",
+    "pages": "576-85",
+    "pmid": "24671021"
+  },
+  "CHARLS_PROFILE": {
+    "key": "CHARLS_PROFILE",
+    "kind": "article",
+    "title": "Cohort profile: the China Health and Retirement Longitudinal Study (CHARLS)",
+    "doi": "10.1093/ije/dys203",
+    "url": "https://doi.org/10.1093/ije/dys203",
+    "authors": [
+      "Zhao, Yaohui",
+      "Hu, Yisong",
+      "Smith, James P",
+      "Strauss, John",
+      "Yang, Gonghuan"
+    ],
+    "year": "2014",
+    "publisher": "Oxford University Press (OUP)",
+    "short_authors": [
+      "Zhao Y",
+      "Hu Y",
+      "Smith JP",
+      "Strauss J",
+      "Yang G"
+    ],
+    "journal": "Int J Epidemiol",
+    "volume": "43",
+    "issue": "1",
+    "pages": "61-8",
+    "pmid": "23243115"
+  },
+  "RAND_HRS": {
+    "key": "RAND_HRS",
+    "kind": "misc",
+    "title": "RAND HRS Longitudinal File 2022 (V1)",
+    "authors": [
+      "RAND Center for the Study of Aging"
+    ],
+    "year": "2025",
+    "publisher": "RAND Center for the Study of Aging",
+    "location": "Santa Monica, CA",
+    "date": "May 2025",
+    "url": "https://hrsdata.isr.umich.edu/node/38308"
+  },
+  "HCHARLS": {
+    "key": "HCHARLS",
+    "kind": "misc",
+    "title": "Harmonized CHARLS dataset and creation code, Version D",
+    "authors": [
+      "Phillips, Drystan",
+      "Green, Hunter",
+      "Petrosyan, Sarah",
+      "Shao, Kanghong",
+      "Wilkens, Jenny",
+      "Lee, Jinkook"
+    ],
+    "year": "2021",
+    "date": "June 2021",
+    "publisher": "Gateway to Global Aging Data",
+    "url": "https://charls.pku.edu.cn/en/Data/Harmonized_CHARLS.htm"
+  },
+  "CIGOLLE": {
+    "key": "CIGOLLE",
+    "kind": "article",
+    "title": "Inconsistency in the Self-report of Chronic Diseases in Panel Surveys: Developing an Adjudication Method for the Health and Retirement Study",
+    "doi": "10.1093/geronb/gbw063",
+    "url": "https://doi.org/10.1093/geronb/gbw063",
+    "authors": [
+      "Cigolle, Christine T",
+      "Nagel, Corey L",
+      "Blaum, Caroline S",
+      "Liang, Jersey",
+      "Quiñones, Ana R"
+    ],
+    "year": "2018",
+    "publisher": "Oxford University Press (OUP)",
+    "short_authors": [
+      "Cigolle CT",
+      "Nagel CL",
+      "Blaum CS",
+      "Liang J",
+      "Quiñones AR"
+    ],
+    "journal": "J Gerontol B Psychol Sci Soc Sci",
+    "volume": "73",
+    "issue": "5",
+    "pages": "901-912",
+    "pmid": "27260670"
+  },
+  "FINE_GRAY": {
+    "key": "FINE_GRAY",
+    "kind": "article",
+    "title": "A Proportional Hazards Model for the Subdistribution of a Competing Risk",
+    "doi": "10.1080/01621459.1999.10474144",
+    "url": "https://doi.org/10.1080/01621459.1999.10474144",
+    "authors": [
+      "Fine, Jason P.",
+      "Gray, Robert J."
+    ],
+    "year": "1999",
+    "publisher": "Informa UK Limited",
+    "journal": "J Am Stat Assoc",
+    "volume": "94",
+    "issue": "446",
+    "pages": "496-509"
+  },
+  "RUBIN": {
+    "key": "RUBIN",
+    "kind": "book",
+    "title": "Multiple Imputation for Nonresponse in Surveys",
+    "doi": "10.1002/9780470316696",
+    "url": "https://doi.org/10.1002/9780470316696",
+    "authors": [
+      "Rubin, Donald B."
+    ],
+    "year": "1987",
+    "publisher": "Wiley",
+    "isbn": [
+      "9780471087052",
+      "9780470316696"
+    ],
+    "location": ""
+  },
+  "WHITE_ROYSTON": {
+    "key": "WHITE_ROYSTON",
+    "kind": "article",
+    "title": "Imputing missing covariate values for the Cox model",
+    "doi": "10.1002/sim.3618",
+    "url": "https://doi.org/10.1002/sim.3618",
+    "authors": [
+      "White, Ian R",
+      "Royston, Patrick"
+    ],
+    "year": "2009",
+    "publisher": "Wiley",
+    "short_authors": [
+      "White IR",
+      "Royston P"
+    ],
+    "journal": "Stat Med",
+    "volume": "28",
+    "issue": "15",
+    "pages": "1982-98",
+    "pmid": "19452569"
+  },
+  "FRAILTY": {
+    "key": "FRAILTY",
+    "kind": "article",
+    "title": "A standard procedure for creating a frailty index",
+    "doi": "10.1186/1471-2318-8-24",
+    "url": "https://doi.org/10.1186/1471-2318-8-24",
+    "authors": [
+      "Searle, Samuel D",
+      "Mitnitski, Arnold",
+      "Gahbauer, Evelyne A",
+      "Gill, Thomas M",
+      "Rockwood, Kenneth"
+    ],
+    "year": "2008",
+    "publisher": "Springer Science and Business Media LLC",
+    "short_authors": [
+      "Searle SD",
+      "Mitnitski A",
+      "Gahbauer EA",
+      "Gill TM",
+      "Rockwood K"
+    ],
+    "journal": "BMC Geriatr",
+    "volume": "8",
+    "issue": "",
+    "pages": "24",
+    "pmid": "18826625"
+  },
+  "SUISSA": {
+    "key": "SUISSA",
+    "kind": "article",
+    "title": "Immortal time bias in pharmaco-epidemiology",
+    "doi": "10.1093/aje/kwm324",
+    "url": "https://doi.org/10.1093/aje/kwm324",
+    "authors": [
+      "Suissa, Samy"
+    ],
+    "year": "2008",
+    "publisher": "Oxford University Press (OUP)",
+    "short_authors": [
+      "Suissa S"
+    ],
+    "journal": "Am J Epidemiol",
+    "volume": "167",
+    "issue": "4",
+    "pages": "492-9",
+    "pmid": "18056625"
+  },
+  "STROBE": {
+    "key": "STROBE",
+    "kind": "article",
+    "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+    "doi": "10.1371/journal.pmed.0040296",
+    "url": "https://doi.org/10.1371/journal.pmed.0040296",
+    "authors": [
+      "von Elm, Erik",
+      "Altman, Douglas G",
+      "Egger, Matthias",
+      "Pocock, Stuart J",
+      "Gøtzsche, Peter C",
+      "Vandenbroucke, Jan P",
+      "STROBE Initiative"
+    ],
+    "year": "2007",
+    "publisher": "Public Library of Science (PLoS)",
+    "short_authors": [
+      "von Elm E",
+      "Altman DG",
+      "Egger M",
+      "Pocock SJ",
+      "Gøtzsche PC",
+      "Vandenbroucke JP",
+      "STROBE Initiative"
+    ],
+    "journal": "PLoS Med",
+    "volume": "4",
+    "issue": "10",
+    "pages": "e296",
+    "pmid": "17941714"
+  },
+  "RECORD": {
+    "key": "RECORD",
+    "kind": "article",
+    "title": "The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) statement",
+    "doi": "10.1371/journal.pmed.1001885",
+    "url": "https://doi.org/10.1371/journal.pmed.1001885",
+    "authors": [
+      "Benchimol, Eric I",
+      "Smeeth, Liam",
+      "Guttmann, Astrid",
+      "Harron, Katie",
+      "Moher, David",
+      "Petersen, Irene",
+      "Sørensen, Henrik T",
+      "von Elm, Erik",
+      "Langan, Sinéad M",
+      "RECORD Working Committee"
+    ],
+    "year": "2015",
+    "publisher": "Public Library of Science (PLoS)",
+    "short_authors": [
+      "Benchimol EI",
+      "Smeeth L",
+      "Guttmann A",
+      "Harron K",
+      "Moher D",
+      "Petersen I",
+      "Sørensen HT",
+      "von Elm E",
+      "Langan SM",
+      "RECORD Working Committee"
+    ],
+    "journal": "PLoS Med",
+    "volume": "12",
+    "issue": "10",
+    "pages": "e1001885",
+    "pmid": "26440803"
+  }
+}

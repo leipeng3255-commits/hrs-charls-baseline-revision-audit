@@ -1,0 +1,52 @@
+# IJE
+Dear Editors of the International Journal of Epidemiology,
+
+Please consider “{{title}}” as an Original Article. Your journal published the Cohort Profiles of the Health and Retirement Study and the China Health and Retirement Longitudinal Study. Researchers using either study to predict outcomes from a baseline interview face a practical choice: a diagnosis in a later release may incorporate an answer supplied years after follow-up began.
+
+Using the revised history increased mortality associations for all {{nshared}} shared US conditions. In China, changes from “no” to “yes” and from “yes” to “no” canceled {{chibpcan_pct}} of their combined contribution for hypertension. For incident nonfatal outcomes, taking competing death into account revealed shifts in opposite directions in the two countries.
+
+Removing people who later disputed a diagnosis did not recover the prospective US association. In addition, admitting later interviews changed results at a fixed duration of follow-up. Tracing one dyslipidemia coding rule in the Chinese release identified {{bugN}} people whose baseline status changed when the rule was corrected. We give readers a practical checklist and reusable extraction examples. The open-source code and synthetic test package are ready for archiving on GitHub and Zenodo.
+
+The structured abstract contains {{abstractWords}} words and the main text {{bodyWords}} words. We enclose the reporting checklist and describe data access and the use of artificial intelligence in the manuscript.
+
+{{ethics}}
+
+All authors reviewed and approved the final manuscript. The authors declare no competing interests.
+
+Sincerely,
+
+{{correspondence}}
+
+# EJE
+Dear Editors of the European Journal of Epidemiology,
+
+Please consider “{{title}}” for publication. In a longitudinal survey, surviving long enough to answer another questionnaire determines who can revise an earlier diagnosis. When the revised value is assigned to the original interview, this selection can change the measured association between disease and death. It can also change the association with a nonfatal event because death prevents further observation of disability.
+
+We compared original and revised histories in the same people with the same follow-up. Averaging the contribution of each direction of change over both possible orders showed how a small net difference could conceal substantial changes in group membership. We accounted for the covariance between estimates within households. Across {{checks}} comparisons, the ratios of bootstrap to analytic standard errors ranged from {{bmin}} to {{bmax}}.
+
+Readers working with repeated interviews can adapt our comparisons of time periods, competing events, and successive releases to their own studies. The open-source code and synthetic test package are ready for archiving on GitHub and Zenodo. The test uses generated participants and exercises the same paired estimators used in the study.
+
+{{ethics}}
+
+All authors reviewed and approved the final manuscript. The authors declare no competing interests.
+
+Sincerely,
+
+{{correspondence}}
+
+# JCE
+Dear Editors of the Journal of Clinical Epidemiology,
+
+We submit “{{title}}” as an original methodological investigation of exposure measurement. A harmonized diagnosis can serve several purposes, from describing lifetime disease to predicting disability from the day of enrollment. Those purposes call for different decisions about whether a later correction belongs in the baseline record.
+
+Working from the questionnaire, released code, and interview histories, we found that the Chinese release used a cancer confirmation response when updating earlier dyslipidemia histories. A disease-matched rule identified {{wrong}} people with at least one erroneous update and {{missed}} with at least one missed update. We prepared a separate note for the data maintainers identifying the release and the affected lines.
+
+Our checklist offers protocol authors and reviewers a way to specify the date of each exposure, report the direction of revisions, and keep participants who later disputed a diagnosis in the primary analysis. The worked examples show how to check published fields against the original answers. The open-source code and synthetic test package are ready for archiving on GitHub and Zenodo, so readers can examine the numerical checks without obtaining participant records.
+
+{{ethics}}
+
+All authors reviewed and approved the final manuscript. The authors declare no competing interests.
+
+Sincerely,
+
+{{correspondence}}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "elapsed_seconds": 2.3627984580016346,
+  "seed": 20261211,
+  "source_data": "synthetic only",
+  "verified": [
+    {
+      "engine": "PE",
+      "N": "1200",
+      "households": "600",
+      "exact": "297",
+      "interval": "375",
+      "incident": "556",
+      "competing": "435",
+      "backfill": "71",
+      "denial": "70",
+      "total": "-0.0903155558195257",
+      "backfill_component": "-0.182275981915703",
+      "denial_component": "0.0919604260961767",
+      "closure_error": "2.77555756156289e-17",
+      "paired_variance": "0.00338469754770932"
+    },
+    {
+      "engine": "FG",
+      "N": "1200",
+      "households": "600",
+      "exact": "297",
+      "interval": "375",
+      "incident": "556",
+      "competing": "435",
+      "backfill": "71",
+      "denial": "70",
+      "total": "-0.0973136778073005",
+      "backfill_component": "0.0176873365538805",
+      "denial_component": "-0.115001014361181",
+      "closure_error": "0",
+      "paired_variance": "0.00420733584362378"
+    }
+  ]
+}

@@ -1,0 +1,4806 @@
+{
+  "status": "PASS",
+  "mismatches": 0,
+  "orphan_reference_count": 0,
+  "article_citation_audit": {
+    "Manuscript_Main_IJE": {
+      "cited_keys": [
+        "HRS_PROFILE",
+        "CHARLS_PROFILE",
+        "CIGOLLE",
+        "SUISSA",
+        "STROBE",
+        "RECORD",
+        "RAND_HRS",
+        "HCHARLS",
+        "FRAILTY",
+        "WHITE_ROYSTON",
+        "RUBIN",
+        "FINE_GRAY"
+      ],
+      "orphan_keys": [],
+      "superscript_groups": 10,
+      "key_messages": 4
+    },
+    "Manuscript_Expanded_Review": {
+      "cited_keys": [
+        "HRS_PROFILE",
+        "CHARLS_PROFILE",
+        "CIGOLLE",
+        "SUISSA",
+        "STROBE",
+        "RECORD",
+        "RAND_HRS",
+        "HCHARLS",
+        "FRAILTY",
+        "WHITE_ROYSTON",
+        "RUBIN",
+        "FINE_GRAY"
+      ],
+      "orphan_keys": [],
+      "superscript_groups": 12,
+      "key_messages": 4
+    }
+  },
+  "word_counts": {
+    "Manuscript_Main_IJE": {
+      "Introduction": 313,
+      "Methods": 970,
+      "Results": 902,
+      "Discussion": 635,
+      "Abstract": 231,
+      "Body": 2820
+    },
+    "Manuscript_Expanded_Review": {
+      "Introduction": 557,
+      "Methods": 1220,
+      "Results": 1207,
+      "Discussion": 1116,
+      "Abstract": 231,
+      "Body": 4100
+    }
+  },
+  "word_count_rule": "Text tokens with internal hyphens or apostrophes count once; headings, reference keys, legends, checklist, title page and declarations excluded from abstract/body.",
+  "word_preview_pages": {
+    "Box1_checklist": 1,
+    "Manuscript_Expanded_Review": 25,
+    "Manuscript_Main_IJE": 20,
+    "STROBE_RECORD_Checklist": 7,
+    "Cover_Letter_EJE": 2,
+    "Cover_Letter_IJE": 2,
+    "Cover_Letter_JCE": 2
+  },
+  "serialized_injections": {
+    "Manuscript_Main_IJE": [
+      {
+        "section": "Abstract / Methods",
+        "paragraph": 20,
+        "offset": 133,
+        "key": "hN",
+        "rendered": "20,520",
+        "source": "step2_metrics/strobe/H10/final"
+      },
+      {
+        "section": "Abstract / Methods",
+        "paragraph": 20,
+        "offset": 153,
+        "key": "wN",
+        "rendered": "18,996",
+        "source": "step2_metrics/strobe/H7/final"
+      },
+      {
+        "section": "Abstract / Methods",
+        "paragraph": 20,
+        "offset": 269,
+        "key": "cN",
+        "rendered": "12,935",
+        "source": "step2_metrics/strobe/C1/final"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 76,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 211,
+        "key": "wlungr",
+        "rendered": "1.160",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/r"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 225,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 257,
+        "key": "wlunglo",
+        "rendered": "1.120",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/lo"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 263,
+        "key": "wlunghi",
+        "rendered": "1.201",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/hi"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 299,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 485,
+        "key": "bugN",
+        "rendered": "725",
+        "source": "step2_metrics/bug/final_r1/changed"
+      },
+      {
+        "section": "Key Messages",
+        "paragraph": 28,
+        "offset": 7,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Key Messages",
+        "paragraph": 28,
+        "offset": 169,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 36,
+        "offset": 503,
+        "key": "agemin",
+        "rendered": "50",
+        "source": "codebook_locked/scope/analysis age"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 38,
+        "offset": 604,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 39,
+        "offset": 37,
+        "key": "items",
+        "rendered": "28",
+        "source": "step3_metrics/fi/items length"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 39,
+        "offset": 88,
+        "key": "required",
+        "rendered": "23",
+        "source": "step3_metrics/fi/required"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 39,
+        "offset": 132,
+        "key": "threshold",
+        "rendered": "0.25",
+        "source": "codebook_locked/FI/score"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 39,
+        "offset": 550,
+        "key": "hrsDepCut",
+        "rendered": "3",
+        "source": "codebook_locked/incident/HRS/primary CES-D threshold"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 39,
+        "offset": 601,
+        "key": "charlsDepCut",
+        "rendered": "10",
+        "source": "codebook_locked/incident/CHARLS/primary CES-D threshold"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 40,
+        "offset": 633,
+        "key": "M",
+        "rendered": "20",
+        "source": "step3_metrics/mice/hrs_w10/M"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 40,
+        "offset": 690,
+        "key": "hrsIter",
+        "rendered": "20",
+        "source": "step3_metrics/mice/hrs_w10/iterations"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 40,
+        "offset": 715,
+        "key": "charlsIter",
+        "rendered": "35",
+        "source": "step3_metrics/mice/charls_w1/iterations"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 40,
+        "offset": 770,
+        "key": "rhat",
+        "rendered": "1.018",
+        "source": "step3_metrics/mice/max Rhat"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 41,
+        "offset": 770,
+        "key": "checks",
+        "rendered": "10",
+        "source": "step3_metrics/bootstrap/checks"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 41,
+        "offset": 785,
+        "key": "B",
+        "rendered": "500",
+        "source": "step3_metrics/bootstrap/B"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 41,
+        "offset": 975,
+        "key": "bmin",
+        "rendered": "0.939",
+        "source": "step3_metrics/bootstrap/bmin"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 41,
+        "offset": 981,
+        "key": "bmax",
+        "rendered": "1.027",
+        "source": "step3_metrics/bootstrap/bmax"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 72,
+        "key": "timeStart",
+        "rendered": "0",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 74,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 78,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 81,
+        "key": "timeMiddle",
+        "rendered": "72",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 90,
+        "key": "timeMiddle",
+        "rendered": "72",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 155,
+        "key": "timeMiddle",
+        "rendered": "72",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 158,
+        "key": "timeLate",
+        "rendered": "120",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w7/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 167,
+        "key": "timeLate",
+        "rendered": "120",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w7/period"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 68,
+        "key": "hN",
+        "rendered": "20,520",
+        "source": "step2_metrics/strobe/H10/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 79,
+        "key": "wN",
+        "rendered": "18,996",
+        "source": "step2_metrics/strobe/H7/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 160,
+        "key": "cN",
+        "rendered": "12,935",
+        "source": "step2_metrics/strobe/C1/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 218,
+        "key": "c45N",
+        "rendered": "16,212",
+        "source": "step2_metrics/strobe/C1_45/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 424,
+        "key": "hearlybackflag_any",
+        "rendered": "12",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 427,
+        "key": "hearlyknown8",
+        "rendered": "1,178",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 434,
+        "key": "hearlyRate",
+        "rendered": "1.0%",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 444,
+        "key": "hsurvivorbackflag_any",
+        "rendered": "2,645",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 450,
+        "key": "hsurvivorknown8",
+        "rendered": "19,889",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 458,
+        "key": "hsurvivorRate",
+        "rendered": "13.3%",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 491,
+        "key": "wearlybackflag_any",
+        "rendered": "0",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 493,
+        "key": "wearlyknown8",
+        "rendered": "1,209",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 500,
+        "key": "wearlyRate",
+        "rendered": "0.0%",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 510,
+        "key": "wsurvivorbackflag_any",
+        "rendered": "3,034",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 516,
+        "key": "wsurvivorknown8",
+        "rendered": "18,442",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 524,
+        "key": "wsurvivorRate",
+        "rendered": "16.5%",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 561,
+        "key": "cearlybackflag_any",
+        "rendered": "0",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 563,
+        "key": "cearlyknown8",
+        "rendered": "371",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 568,
+        "key": "cearlyRate",
+        "rendered": "0.0%",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 578,
+        "key": "csurvivorbackflag_any",
+        "rendered": "6,493",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 584,
+        "key": "csurvivorknown8",
+        "rendered": "15,230",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 45,
+        "offset": 592,
+        "key": "csurvivorRate",
+        "rendered": "42.6%",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 46,
+        "offset": 381,
+        "key": "hfollowup_waves",
+        "rendered": "1.135",
+        "source": "step2_metrics/models/H10/any/adjusted Poisson/followup_waves"
+      },
+      {
+        "section": "Results",
+        "paragraph": 46,
+        "offset": 388,
+        "key": "wfollowup_waves",
+        "rendered": "1.102",
+        "source": "step2_metrics/models/H7/any/adjusted Poisson/followup_waves"
+      },
+      {
+        "section": "Results",
+        "paragraph": 46,
+        "offset": 399,
+        "key": "cfollowup_waves",
+        "rendered": "1.169",
+        "source": "step2_metrics/models/C1/any/adjusted Poisson/followup_waves"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 61,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 212,
+        "key": "hMinRHR",
+        "rendered": "1.030",
+        "source": "step3_metrics/mortality/hrs_w10/shared/core/total/MinRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 221,
+        "key": "hMaxRHR",
+        "rendered": "1.105",
+        "source": "step3_metrics/mortality/hrs_w10/shared/core/total/MaxRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 244,
+        "key": "wMinRHR",
+        "rendered": "1.028",
+        "source": "step3_metrics/mortality/hrs_w7/shared/core/total/MinRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 253,
+        "key": "wMaxRHR",
+        "rendered": "1.160",
+        "source": "step3_metrics/mortality/hrs_w7/shared/core/total/MaxRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 332,
+        "key": "wlungref",
+        "rendered": "1.673",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/ref"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 341,
+        "key": "wlungharm",
+        "rendered": "1.941",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/harm"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 371,
+        "key": "wlungr",
+        "rendered": "1.160",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 378,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 385,
+        "key": "wlunglo",
+        "rendered": "1.120",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 391,
+        "key": "wlunghi",
+        "rendered": "1.201",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 447,
+        "key": "hlungr",
+        "rendered": "1.105",
+        "source": "step3_metrics/mortality/hrs_w10/lung/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 454,
+        "key": "hlunglo",
+        "rendered": "1.072",
+        "source": "step3_metrics/mortality/hrs_w10/lung/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 460,
+        "key": "hlunghi",
+        "rendered": "1.139",
+        "source": "step3_metrics/mortality/hrs_w10/lung/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 574,
+        "key": "hexup",
+        "rendered": "8",
+        "source": "step3_metrics/mortality/hrs_w10/exclusion >1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 47,
+        "offset": 599,
+        "key": "wexup",
+        "rendered": "8",
+        "source": "step3_metrics/mortality/hrs_w7/exclusion >1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 172,
+        "key": "chibpup",
+        "rendered": "-0.058",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/shapley01"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 183,
+        "key": "chibpdn",
+        "rendered": "0.070",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/shapley10"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 250,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 278,
+        "key": "chibpr",
+        "rendered": "1.012",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 330,
+        "key": "cheartcan_pct",
+        "rendered": "72.3%",
+        "source": "step3_metrics/mortality/charls_w1/heart/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 388,
+        "key": "ccancrr",
+        "rendered": "1.440",
+        "source": "step3_metrics/mortality/charls_w1/cancr/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 395,
+        "key": "ccancrlo",
+        "rendered": "1.040",
+        "source": "step3_metrics/mortality/charls_w1/cancr/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 401,
+        "key": "ccancrhi",
+        "rendered": "1.995",
+        "source": "step3_metrics/mortality/charls_w1/cancr/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 435,
+        "key": "ecancrr",
+        "rendered": "1.314",
+        "source": "step3_metrics/mortality/ce/cancr/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 442,
+        "key": "ecancrlo",
+        "rendered": "1.030",
+        "source": "step3_metrics/mortality/ce/cancr/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 48,
+        "offset": 448,
+        "key": "ecancrhi",
+        "rendered": "1.675",
+        "source": "step3_metrics/mortality/ce/cancr/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 83,
+        "key": "charls_w1_2011dead",
+        "rendered": "1,660",
+        "source": "step3_metrics/mortality_window_counts/charls_w1_2011/death"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 92,
+        "key": "charls_w1_2011_extdead",
+        "rendered": "2,873",
+        "source": "step3_metrics/mortality_window_counts/charls_w1_2011_ext/death"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 352,
+        "key": "ehibpref",
+        "rendered": "1.461",
+        "source": "step3_metrics/mortality/ce/hibp/core/ref"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 392,
+        "key": "ehibpharm",
+        "rendered": "1.463",
+        "source": "step3_metrics/mortality/ce/hibp/core/harm"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 446,
+        "key": "ehibpup",
+        "rendered": "-0.031",
+        "source": "step3_metrics/mortality/ce/hibp/core/shapley01"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 464,
+        "key": "ehibpdn",
+        "rendered": "0.032",
+        "source": "step3_metrics/mortality/ce/hibp/core/shapley10"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 518,
+        "key": "ehibpr",
+        "rendered": "1.001",
+        "source": "step3_metrics/mortality/ce/hibp/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 525,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 532,
+        "key": "ehibplo",
+        "rendered": "0.954",
+        "source": "step3_metrics/mortality/ce/hibp/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 538,
+        "key": "ehibphi",
+        "rendered": "1.051",
+        "source": "step3_metrics/mortality/ce/hibp/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 49,
+        "offset": 665,
+        "key": "ehibpex",
+        "rendered": "1.046",
+        "source": "step3_metrics/mortality/ce/hibp/core/ex"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 123,
+        "key": "hlow",
+        "rendered": "27",
+        "source": "step4_metrics/competing/hrs_w10/FG<1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 129,
+        "key": "ncomb",
+        "rendered": "32",
+        "source": "step4_metrics/competing/one cohort/FG/grid"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 159,
+        "key": "wlow",
+        "rendered": "29",
+        "source": "step4_metrics/competing/hrs_w7/FG<1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 165,
+        "key": "ncomb",
+        "rendered": "32",
+        "source": "step4_metrics/competing/one cohort/FG/grid"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 206,
+        "key": "chigh",
+        "rendered": "28",
+        "source": "step4_metrics/competing/charls_w1/FG>1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 212,
+        "key": "ncomb",
+        "rendered": "32",
+        "source": "step4_metrics/competing/one cohort/FG/grid"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 293,
+        "key": "hevent",
+        "rendered": "0.993",
+        "source": "step4_metrics/competing/hrs_w10/CSevent/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 314,
+        "key": "hcomp",
+        "rendered": "1.069",
+        "source": "step4_metrics/competing/hrs_w10/CSdeath/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 344,
+        "key": "hfg",
+        "rendered": "0.982",
+        "source": "step4_metrics/competing/hrs_w10/FG/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 426,
+        "key": "cevent",
+        "rendered": "1.100",
+        "source": "step4_metrics/competing/charls_w1/CSevent/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 433,
+        "key": "ccomp",
+        "rendered": "1.040",
+        "source": "step4_metrics/competing/charls_w1/CSdeath/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 50,
+        "offset": 444,
+        "key": "cfg",
+        "rendered": "1.074",
+        "source": "step4_metrics/competing/charls_w1/FG/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 100,
+        "key": "hearlyhigher",
+        "rendered": "8",
+        "source": "step4_metrics/mechanism/wald/hrs_w10/early higher"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 105,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 144,
+        "key": "wearlyhigher",
+        "rendered": "8",
+        "source": "step4_metrics/mechanism/wald/hrs_w7/early higher"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 201,
+        "key": "hearlypos",
+        "rendered": "7",
+        "source": "step4_metrics/mechanism/wald/hrs_w10/CI>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 226,
+        "key": "wearlypos",
+        "rendered": "7",
+        "source": "step4_metrics/mechanism/wald/hrs_w7/CI>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 318,
+        "key": "hchi",
+        "rendered": "6",
+        "source": "step4_metrics/ph_summary/hrs_w10/change>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 324,
+        "key": "wchi",
+        "rendered": "7",
+        "source": "step4_metrics/ph_summary/hrs_w7/change>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 406,
+        "key": "cearlyhigher",
+        "rendered": "0",
+        "source": "step4_metrics/mechanism/wald/charls_w1/early higher"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 512,
+        "key": "ek1",
+        "rendered": "1.028",
+        "source": "step4_metrics/drift/ce/k1/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 519,
+        "key": "ek2",
+        "rendered": "0.978",
+        "source": "step4_metrics/drift/ce/k2/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 530,
+        "key": "ek3",
+        "rendered": "1.028",
+        "source": "step4_metrics/drift/ce/k3/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 634,
+        "key": "hall_f6",
+        "rendered": "1.056",
+        "source": "step4_metrics/drift/hrs_w10/all_f6/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 644,
+        "key": "wall_f6",
+        "rendered": "1.063",
+        "source": "step4_metrics/drift/hrs_w7/all_f6/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 34,
+        "key": "runs",
+        "rendered": "99,300",
+        "source": "step4_metrics/simulation/repetitions"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 52,
+        "key": "simN",
+        "rendered": "15,000",
+        "source": "step4_metrics/simulation grid/N"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 123,
+        "key": "prev",
+        "rendered": "0.25",
+        "source": "step4_metrics/simulation grid/p0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 160,
+        "key": "truehr",
+        "rendered": "1.50",
+        "source": "step4_metrics/simulation grid/trueHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 307,
+        "key": "fitConditions",
+        "rendered": "8",
+        "source": "step4_metrics/simulation/fit/DGM3/n (both cohorts)"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 439,
+        "key": "fithrs_w10",
+        "rendered": "-2.205",
+        "source": "step4_metrics/simulation/fit/hrs_w10/DGM3"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 472,
+        "key": "fitcharls_w1",
+        "rendered": "-0.470",
+        "source": "step4_metrics/simulation/fit/charls_w1/DGM3"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 67,
+        "key": "strictFI",
+        "rendered": "0.30",
+        "source": "step4_metrics/tables/step4d_sensitivity_stress_matrix/test/fi30 (hundredths); checked against Step 4 FI v2 threshold"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 99,
+        "key": "hfi30",
+        "rendered": "0.981",
+        "source": "step4_metrics/sensitivity/hrs_w10/fi30/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 106,
+        "key": "wfi30",
+        "rendered": "0.973",
+        "source": "step4_metrics/sensitivity/hrs_w7/fi30/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 117,
+        "key": "cfi30",
+        "rendered": "1.151",
+        "source": "step4_metrics/sensitivity/charls_w1/fi30/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 245,
+        "key": "hfibin",
+        "rendered": "0.981",
+        "source": "step4_metrics/sensitivity/hrs_w10/fibin/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 252,
+        "key": "wfibin",
+        "rendered": "0.971",
+        "source": "step4_metrics/sensitivity/hrs_w7/fibin/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 263,
+        "key": "cfibin",
+        "rendered": "1.108",
+        "source": "step4_metrics/sensitivity/charls_w1/fibin/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 477,
+        "key": "offmin",
+        "rendered": "10,824",
+        "source": "step4_metrics/self_only/official/min"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 484,
+        "key": "offmax",
+        "rendered": "10,891",
+        "source": "step4_metrics/self_only/official/max"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 542,
+        "key": "extmin",
+        "rendered": "2,250",
+        "source": "step4_metrics/self_only/extended/min"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 548,
+        "key": "extmax",
+        "rendered": "2,257",
+        "source": "step4_metrics/self_only/extended/max"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 607,
+        "key": "proxy5_pct",
+        "rendered": "90.4%",
+        "source": "step4_metrics/proxy_observation/5; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 617,
+        "key": "proxy6_pct",
+        "rendered": "91.2%",
+        "source": "step4_metrics/proxy_observation/6; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 118,
+        "key": "line0",
+        "rendered": "8821",
+        "source": "step2_metrics/bug/source_lines/0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 123,
+        "key": "line1",
+        "rendered": "8834",
+        "source": "step2_metrics/bug/source_lines/1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 132,
+        "key": "line2",
+        "rendered": "10753",
+        "source": "step2_metrics/bug/source_lines/2"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 138,
+        "key": "line3",
+        "rendered": "10768",
+        "source": "step2_metrics/bug/source_lines/3"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 168,
+        "key": "wrong",
+        "rendered": "152",
+        "source": "step2_metrics/bug/distinct_people_wrong"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 223,
+        "key": "missed",
+        "rendered": "932",
+        "source": "step2_metrics/bug/distinct_people_missed"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 350,
+        "key": "bugN",
+        "rendered": "725",
+        "source": "step2_metrics/bug/final_r1/changed"
+      },
+      {
+        "section": "Figure 1. Baseline disease revisions and the opportunity for another interview",
+        "paragraph": 92,
+        "offset": 391,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Figure 3. Nonfatal outcomes and competing mortality",
+        "paragraph": 96,
+        "offset": 759,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 102,
+        "offset": 375,
+        "key": "proxy5_pct",
+        "rendered": "90.4%",
+        "source": "step4_metrics/proxy_observation/5; proportion displayed as percent"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 102,
+        "offset": 385,
+        "key": "proxy6_pct",
+        "rendered": "91.2%",
+        "source": "step4_metrics/proxy_observation/6; proportion displayed as percent"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 102,
+        "offset": 479,
+        "key": "extmin",
+        "rendered": "2,250",
+        "source": "step4_metrics/self_only/extended/min"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 102,
+        "offset": 485,
+        "key": "extmax",
+        "rendered": "2,257",
+        "source": "step4_metrics/self_only/extended/max"
+      }
+    ],
+    "Manuscript_Expanded_Review": [
+      {
+        "section": "Abstract / Methods",
+        "paragraph": 20,
+        "offset": 133,
+        "key": "hN",
+        "rendered": "20,520",
+        "source": "step2_metrics/strobe/H10/final"
+      },
+      {
+        "section": "Abstract / Methods",
+        "paragraph": 20,
+        "offset": 153,
+        "key": "wN",
+        "rendered": "18,996",
+        "source": "step2_metrics/strobe/H7/final"
+      },
+      {
+        "section": "Abstract / Methods",
+        "paragraph": 20,
+        "offset": 269,
+        "key": "cN",
+        "rendered": "12,935",
+        "source": "step2_metrics/strobe/C1/final"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 76,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 211,
+        "key": "wlungr",
+        "rendered": "1.160",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/r"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 225,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 257,
+        "key": "wlunglo",
+        "rendered": "1.120",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/lo"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 263,
+        "key": "wlunghi",
+        "rendered": "1.201",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/hi"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 299,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Abstract / Results",
+        "paragraph": 22,
+        "offset": 485,
+        "key": "bugN",
+        "rendered": "725",
+        "source": "step2_metrics/bug/final_r1/changed"
+      },
+      {
+        "section": "Key Messages",
+        "paragraph": 28,
+        "offset": 7,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Key Messages",
+        "paragraph": 28,
+        "offset": 169,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 39,
+        "offset": 503,
+        "key": "agemin",
+        "rendered": "50",
+        "source": "codebook_locked/scope/analysis age"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 42,
+        "offset": 604,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 37,
+        "key": "items",
+        "rendered": "28",
+        "source": "step3_metrics/fi/items length"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 88,
+        "key": "required",
+        "rendered": "23",
+        "source": "step3_metrics/fi/required"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 132,
+        "key": "threshold",
+        "rendered": "0.25",
+        "source": "codebook_locked/FI/score"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 550,
+        "key": "hrsDepCut",
+        "rendered": "3",
+        "source": "codebook_locked/incident/HRS/primary CES-D threshold"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 43,
+        "offset": 601,
+        "key": "charlsDepCut",
+        "rendered": "10",
+        "source": "codebook_locked/incident/CHARLS/primary CES-D threshold"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 45,
+        "offset": 633,
+        "key": "M",
+        "rendered": "20",
+        "source": "step3_metrics/mice/hrs_w10/M"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 45,
+        "offset": 690,
+        "key": "hrsIter",
+        "rendered": "20",
+        "source": "step3_metrics/mice/hrs_w10/iterations"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 45,
+        "offset": 715,
+        "key": "charlsIter",
+        "rendered": "35",
+        "source": "step3_metrics/mice/charls_w1/iterations"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 45,
+        "offset": 770,
+        "key": "rhat",
+        "rendered": "1.018",
+        "source": "step3_metrics/mice/max Rhat"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 46,
+        "offset": 770,
+        "key": "checks",
+        "rendered": "10",
+        "source": "step3_metrics/bootstrap/checks"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 46,
+        "offset": 785,
+        "key": "B",
+        "rendered": "500",
+        "source": "step3_metrics/bootstrap/B"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 46,
+        "offset": 975,
+        "key": "bmin",
+        "rendered": "0.939",
+        "source": "step3_metrics/bootstrap/bmin"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 46,
+        "offset": 981,
+        "key": "bmax",
+        "rendered": "1.027",
+        "source": "step3_metrics/bootstrap/bmax"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 72,
+        "key": "timeStart",
+        "rendered": "0",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 74,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 78,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 81,
+        "key": "timeMiddle",
+        "rendered": "72",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 90,
+        "key": "timeMiddle",
+        "rendered": "72",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 155,
+        "key": "timeMiddle",
+        "rendered": "72",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 158,
+        "key": "timeLate",
+        "rendered": "120",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w7/period"
+      },
+      {
+        "section": "Methods",
+        "paragraph": 49,
+        "offset": 167,
+        "key": "timeLate",
+        "rendered": "120",
+        "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w7/period"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 68,
+        "key": "hN",
+        "rendered": "20,520",
+        "source": "step2_metrics/strobe/H10/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 79,
+        "key": "wN",
+        "rendered": "18,996",
+        "source": "step2_metrics/strobe/H7/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 160,
+        "key": "cN",
+        "rendered": "12,935",
+        "source": "step2_metrics/strobe/C1/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 218,
+        "key": "c45N",
+        "rendered": "16,212",
+        "source": "step2_metrics/strobe/C1_45/final"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 424,
+        "key": "hearlybackflag_any",
+        "rendered": "12",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 427,
+        "key": "hearlyknown8",
+        "rendered": "1,178",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 434,
+        "key": "hearlyRate",
+        "rendered": "1.0%",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 444,
+        "key": "hsurvivorbackflag_any",
+        "rendered": "2,645",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 450,
+        "key": "hsurvivorknown8",
+        "rendered": "19,889",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 458,
+        "key": "hsurvivorRate",
+        "rendered": "13.3%",
+        "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 491,
+        "key": "wearlybackflag_any",
+        "rendered": "0",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 493,
+        "key": "wearlyknown8",
+        "rendered": "1,209",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 500,
+        "key": "wearlyRate",
+        "rendered": "0.0%",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 510,
+        "key": "wsurvivorbackflag_any",
+        "rendered": "3,034",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 516,
+        "key": "wsurvivorknown8",
+        "rendered": "18,442",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 524,
+        "key": "wsurvivorRate",
+        "rendered": "16.5%",
+        "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 561,
+        "key": "cearlybackflag_any",
+        "rendered": "0",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 563,
+        "key": "cearlyknown8",
+        "rendered": "371",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 568,
+        "key": "cearlyRate",
+        "rendered": "0.0%",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 578,
+        "key": "csurvivorbackflag_any",
+        "rendered": "6,493",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/backflag_any"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 584,
+        "key": "csurvivorknown8",
+        "rendered": "15,230",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 51,
+        "offset": 592,
+        "key": "csurvivorRate",
+        "rendered": "42.6%",
+        "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/backflag_any per known8"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 381,
+        "key": "hfollowup_waves",
+        "rendered": "1.135",
+        "source": "step2_metrics/models/H10/any/adjusted Poisson/followup_waves"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 388,
+        "key": "wfollowup_waves",
+        "rendered": "1.102",
+        "source": "step2_metrics/models/H7/any/adjusted Poisson/followup_waves"
+      },
+      {
+        "section": "Results",
+        "paragraph": 52,
+        "offset": 399,
+        "key": "cfollowup_waves",
+        "rendered": "1.169",
+        "source": "step2_metrics/models/C1/any/adjusted Poisson/followup_waves"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 61,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 212,
+        "key": "hMinRHR",
+        "rendered": "1.030",
+        "source": "step3_metrics/mortality/hrs_w10/shared/core/total/MinRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 221,
+        "key": "hMaxRHR",
+        "rendered": "1.105",
+        "source": "step3_metrics/mortality/hrs_w10/shared/core/total/MaxRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 244,
+        "key": "wMinRHR",
+        "rendered": "1.028",
+        "source": "step3_metrics/mortality/hrs_w7/shared/core/total/MinRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 253,
+        "key": "wMaxRHR",
+        "rendered": "1.160",
+        "source": "step3_metrics/mortality/hrs_w7/shared/core/total/MaxRHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 332,
+        "key": "wlungref",
+        "rendered": "1.673",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/ref"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 341,
+        "key": "wlungharm",
+        "rendered": "1.941",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/harm"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 371,
+        "key": "wlungr",
+        "rendered": "1.160",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 378,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 385,
+        "key": "wlunglo",
+        "rendered": "1.120",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 391,
+        "key": "wlunghi",
+        "rendered": "1.201",
+        "source": "step3_metrics/mortality/hrs_w7/lung/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 447,
+        "key": "hlungr",
+        "rendered": "1.105",
+        "source": "step3_metrics/mortality/hrs_w10/lung/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 454,
+        "key": "hlunglo",
+        "rendered": "1.072",
+        "source": "step3_metrics/mortality/hrs_w10/lung/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 460,
+        "key": "hlunghi",
+        "rendered": "1.139",
+        "source": "step3_metrics/mortality/hrs_w10/lung/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 574,
+        "key": "hexup",
+        "rendered": "8",
+        "source": "step3_metrics/mortality/hrs_w10/exclusion >1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 53,
+        "offset": 599,
+        "key": "wexup",
+        "rendered": "8",
+        "source": "step3_metrics/mortality/hrs_w7/exclusion >1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 172,
+        "key": "chibpup",
+        "rendered": "-0.058",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/shapley01"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 183,
+        "key": "chibpdn",
+        "rendered": "0.070",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/shapley10"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 250,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 278,
+        "key": "chibpr",
+        "rendered": "1.012",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 330,
+        "key": "cheartcan_pct",
+        "rendered": "72.3%",
+        "source": "step3_metrics/mortality/charls_w1/heart/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 388,
+        "key": "ccancrr",
+        "rendered": "1.440",
+        "source": "step3_metrics/mortality/charls_w1/cancr/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 395,
+        "key": "ccancrlo",
+        "rendered": "1.040",
+        "source": "step3_metrics/mortality/charls_w1/cancr/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 401,
+        "key": "ccancrhi",
+        "rendered": "1.995",
+        "source": "step3_metrics/mortality/charls_w1/cancr/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 435,
+        "key": "ecancrr",
+        "rendered": "1.314",
+        "source": "step3_metrics/mortality/ce/cancr/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 442,
+        "key": "ecancrlo",
+        "rendered": "1.030",
+        "source": "step3_metrics/mortality/ce/cancr/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 54,
+        "offset": 448,
+        "key": "ecancrhi",
+        "rendered": "1.675",
+        "source": "step3_metrics/mortality/ce/cancr/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 83,
+        "key": "charls_w1_2011dead",
+        "rendered": "1,660",
+        "source": "step3_metrics/mortality_window_counts/charls_w1_2011/death"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 92,
+        "key": "charls_w1_2011_extdead",
+        "rendered": "2,873",
+        "source": "step3_metrics/mortality_window_counts/charls_w1_2011_ext/death"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 352,
+        "key": "ehibpref",
+        "rendered": "1.461",
+        "source": "step3_metrics/mortality/ce/hibp/core/ref"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 392,
+        "key": "ehibpharm",
+        "rendered": "1.463",
+        "source": "step3_metrics/mortality/ce/hibp/core/harm"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 446,
+        "key": "ehibpup",
+        "rendered": "-0.031",
+        "source": "step3_metrics/mortality/ce/hibp/core/shapley01"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 464,
+        "key": "ehibpdn",
+        "rendered": "0.032",
+        "source": "step3_metrics/mortality/ce/hibp/core/shapley10"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 518,
+        "key": "ehibpr",
+        "rendered": "1.001",
+        "source": "step3_metrics/mortality/ce/hibp/core/r"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 525,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 532,
+        "key": "ehibplo",
+        "rendered": "0.954",
+        "source": "step3_metrics/mortality/ce/hibp/core/lo"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 538,
+        "key": "ehibphi",
+        "rendered": "1.051",
+        "source": "step3_metrics/mortality/ce/hibp/core/hi"
+      },
+      {
+        "section": "Results",
+        "paragraph": 55,
+        "offset": 665,
+        "key": "ehibpex",
+        "rendered": "1.046",
+        "source": "step3_metrics/mortality/ce/hibp/core/ex"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 123,
+        "key": "hlow",
+        "rendered": "27",
+        "source": "step4_metrics/competing/hrs_w10/FG<1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 129,
+        "key": "ncomb",
+        "rendered": "32",
+        "source": "step4_metrics/competing/one cohort/FG/grid"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 159,
+        "key": "wlow",
+        "rendered": "29",
+        "source": "step4_metrics/competing/hrs_w7/FG<1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 165,
+        "key": "ncomb",
+        "rendered": "32",
+        "source": "step4_metrics/competing/one cohort/FG/grid"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 206,
+        "key": "chigh",
+        "rendered": "28",
+        "source": "step4_metrics/competing/charls_w1/FG>1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 212,
+        "key": "ncomb",
+        "rendered": "32",
+        "source": "step4_metrics/competing/one cohort/FG/grid"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 293,
+        "key": "hevent",
+        "rendered": "0.993",
+        "source": "step4_metrics/competing/hrs_w10/CSevent/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 314,
+        "key": "hcomp",
+        "rendered": "1.069",
+        "source": "step4_metrics/competing/hrs_w10/CSdeath/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 344,
+        "key": "hfg",
+        "rendered": "0.982",
+        "source": "step4_metrics/competing/hrs_w10/FG/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 426,
+        "key": "cevent",
+        "rendered": "1.100",
+        "source": "step4_metrics/competing/charls_w1/CSevent/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 433,
+        "key": "ccomp",
+        "rendered": "1.040",
+        "source": "step4_metrics/competing/charls_w1/CSdeath/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 56,
+        "offset": 444,
+        "key": "cfg",
+        "rendered": "1.074",
+        "source": "step4_metrics/competing/charls_w1/FG/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 57,
+        "offset": 128,
+        "key": "wevent",
+        "rendered": "1.002",
+        "source": "step4_metrics/competing/hrs_w7/CSevent/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 57,
+        "offset": 183,
+        "key": "wcomp",
+        "rendered": "1.078",
+        "source": "step4_metrics/competing/hrs_w7/CSdeath/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 57,
+        "offset": 224,
+        "key": "wfg",
+        "rendered": "0.974",
+        "source": "step4_metrics/competing/hrs_w7/FG/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 100,
+        "key": "hearlyhigher",
+        "rendered": "8",
+        "source": "step4_metrics/mechanism/wald/hrs_w10/early higher"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 105,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 144,
+        "key": "wearlyhigher",
+        "rendered": "8",
+        "source": "step4_metrics/mechanism/wald/hrs_w7/early higher"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 201,
+        "key": "hearlypos",
+        "rendered": "7",
+        "source": "step4_metrics/mechanism/wald/hrs_w10/CI>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 226,
+        "key": "wearlypos",
+        "rendered": "7",
+        "source": "step4_metrics/mechanism/wald/hrs_w7/CI>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 318,
+        "key": "hchi",
+        "rendered": "6",
+        "source": "step4_metrics/ph_summary/hrs_w10/change>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 324,
+        "key": "wchi",
+        "rendered": "7",
+        "source": "step4_metrics/ph_summary/hrs_w7/change>0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 406,
+        "key": "cearlyhigher",
+        "rendered": "0",
+        "source": "step4_metrics/mechanism/wald/charls_w1/early higher"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 512,
+        "key": "ek1",
+        "rendered": "1.028",
+        "source": "step4_metrics/drift/ce/k1/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 519,
+        "key": "ek2",
+        "rendered": "0.978",
+        "source": "step4_metrics/drift/ce/k2/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 530,
+        "key": "ek3",
+        "rendered": "1.028",
+        "source": "step4_metrics/drift/ce/k3/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 634,
+        "key": "hall_f6",
+        "rendered": "1.056",
+        "source": "step4_metrics/drift/hrs_w10/all_f6/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 59,
+        "offset": 644,
+        "key": "wall_f6",
+        "rendered": "1.063",
+        "source": "step4_metrics/drift/hrs_w7/all_f6/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 34,
+        "key": "runs",
+        "rendered": "99,300",
+        "source": "step4_metrics/simulation/repetitions"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 52,
+        "key": "simN",
+        "rendered": "15,000",
+        "source": "step4_metrics/simulation grid/N"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 123,
+        "key": "prev",
+        "rendered": "0.25",
+        "source": "step4_metrics/simulation grid/p0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 160,
+        "key": "truehr",
+        "rendered": "1.50",
+        "source": "step4_metrics/simulation grid/trueHR"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 307,
+        "key": "fitConditions",
+        "rendered": "8",
+        "source": "step4_metrics/simulation/fit/DGM3/n (both cohorts)"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 439,
+        "key": "fithrs_w10",
+        "rendered": "-2.205",
+        "source": "step4_metrics/simulation/fit/hrs_w10/DGM3"
+      },
+      {
+        "section": "Results",
+        "paragraph": 60,
+        "offset": 472,
+        "key": "fitcharls_w1",
+        "rendered": "-0.470",
+        "source": "step4_metrics/simulation/fit/charls_w1/DGM3"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 67,
+        "key": "strictFI",
+        "rendered": "0.30",
+        "source": "step4_metrics/tables/step4d_sensitivity_stress_matrix/test/fi30 (hundredths); checked against Step 4 FI v2 threshold"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 99,
+        "key": "hfi30",
+        "rendered": "0.981",
+        "source": "step4_metrics/sensitivity/hrs_w10/fi30/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 106,
+        "key": "wfi30",
+        "rendered": "0.973",
+        "source": "step4_metrics/sensitivity/hrs_w7/fi30/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 117,
+        "key": "cfi30",
+        "rendered": "1.151",
+        "source": "step4_metrics/sensitivity/charls_w1/fi30/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 245,
+        "key": "hfibin",
+        "rendered": "0.981",
+        "source": "step4_metrics/sensitivity/hrs_w10/fibin/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 252,
+        "key": "wfibin",
+        "rendered": "0.971",
+        "source": "step4_metrics/sensitivity/hrs_w7/fibin/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 263,
+        "key": "cfibin",
+        "rendered": "1.108",
+        "source": "step4_metrics/sensitivity/charls_w1/fibin/median"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 477,
+        "key": "offmin",
+        "rendered": "10,824",
+        "source": "step4_metrics/self_only/official/min"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 484,
+        "key": "offmax",
+        "rendered": "10,891",
+        "source": "step4_metrics/self_only/official/max"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 542,
+        "key": "extmin",
+        "rendered": "2,250",
+        "source": "step4_metrics/self_only/extended/min"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 548,
+        "key": "extmax",
+        "rendered": "2,257",
+        "source": "step4_metrics/self_only/extended/max"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 607,
+        "key": "proxy5_pct",
+        "rendered": "90.4%",
+        "source": "step4_metrics/proxy_observation/5; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 61,
+        "offset": 617,
+        "key": "proxy6_pct",
+        "rendered": "91.2%",
+        "source": "step4_metrics/proxy_observation/6; proportion displayed as percent"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 118,
+        "key": "line0",
+        "rendered": "8821",
+        "source": "step2_metrics/bug/source_lines/0"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 123,
+        "key": "line1",
+        "rendered": "8834",
+        "source": "step2_metrics/bug/source_lines/1"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 132,
+        "key": "line2",
+        "rendered": "10753",
+        "source": "step2_metrics/bug/source_lines/2"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 138,
+        "key": "line3",
+        "rendered": "10768",
+        "source": "step2_metrics/bug/source_lines/3"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 168,
+        "key": "wrong",
+        "rendered": "152",
+        "source": "step2_metrics/bug/distinct_people_wrong"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 223,
+        "key": "missed",
+        "rendered": "932",
+        "source": "step2_metrics/bug/distinct_people_missed"
+      },
+      {
+        "section": "Results",
+        "paragraph": 65,
+        "offset": 350,
+        "key": "bugN",
+        "rendered": "725",
+        "source": "step2_metrics/bug/final_r1/changed"
+      },
+      {
+        "section": "Figure 1. Baseline disease revisions and the opportunity for another interview",
+        "paragraph": 108,
+        "offset": 391,
+        "key": "cut",
+        "rendered": "24",
+        "source": "step1_audit_metrics/definitions/early"
+      },
+      {
+        "section": "Figure 3. Nonfatal outcomes and competing mortality",
+        "paragraph": 112,
+        "offset": 759,
+        "key": "conf",
+        "rendered": "95",
+        "source": "step3_metrics/mortality/Rubin CI width and df"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 118,
+        "offset": 375,
+        "key": "proxy5_pct",
+        "rendered": "90.4%",
+        "source": "step4_metrics/proxy_observation/5; proportion displayed as percent"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 118,
+        "offset": 385,
+        "key": "proxy6_pct",
+        "rendered": "91.2%",
+        "source": "step4_metrics/proxy_observation/6; proportion displayed as percent"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 118,
+        "offset": 479,
+        "key": "extmin",
+        "rendered": "2,250",
+        "source": "step4_metrics/self_only/extended/min"
+      },
+      {
+        "section": "Figure S2. Sensitivity analyses and the coding of dyslipidemia revisions",
+        "paragraph": 118,
+        "offset": 485,
+        "key": "extmax",
+        "rendered": "2,257",
+        "source": "step4_metrics/self_only/extended/max"
+      }
+    ],
+    "Cover_Letter_IJE": [
+      {
+        "section": "IJE cover letter",
+        "paragraph": 2,
+        "offset": 67,
+        "key": "nshared",
+        "rendered": "8",
+        "source": "step2_metrics/rates/shared disease matrix"
+      },
+      {
+        "section": "IJE cover letter",
+        "paragraph": 2,
+        "offset": 160,
+        "key": "chibpcan_pct",
+        "rendered": "90.6%",
+        "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent"
+      },
+      {
+        "section": "IJE cover letter",
+        "paragraph": 3,
+        "offset": 256,
+        "key": "bugN",
+        "rendered": "725",
+        "source": "step2_metrics/bug/final_r1/changed"
+      }
+    ],
+    "Cover_Letter_EJE": [
+      {
+        "section": "EJE cover letter",
+        "paragraph": 2,
+        "offset": 333,
+        "key": "checks",
+        "rendered": "10",
+        "source": "step3_metrics/bootstrap/checks"
+      },
+      {
+        "section": "EJE cover letter",
+        "paragraph": 2,
+        "offset": 413,
+        "key": "bmin",
+        "rendered": "0.939",
+        "source": "step3_metrics/bootstrap/bmin"
+      },
+      {
+        "section": "EJE cover letter",
+        "paragraph": 2,
+        "offset": 422,
+        "key": "bmax",
+        "rendered": "1.027",
+        "source": "step3_metrics/bootstrap/bmax"
+      }
+    ],
+    "Cover_Letter_JCE": [
+      {
+        "section": "JCE cover letter",
+        "paragraph": 2,
+        "offset": 222,
+        "key": "wrong",
+        "rendered": "152",
+        "source": "step2_metrics/bug/distinct_people_wrong"
+      },
+      {
+        "section": "JCE cover letter",
+        "paragraph": 2,
+        "offset": 272,
+        "key": "missed",
+        "rendered": "932",
+        "source": "step2_metrics/bug/distinct_people_missed"
+      }
+    ]
+  },
+  "injection_counts": {
+    "Manuscript_Main_IJE": 156,
+    "Manuscript_Expanded_Review": 159,
+    "Cover_Letter_IJE": 3,
+    "Cover_Letter_EJE": 3,
+    "Cover_Letter_JCE": 2
+  },
+  "release_specific_disclosure_fields": [
+    [
+      "do_hash",
+      "4c441fbb250f6274a96f5e39f1b9c12045a0a6023223fbb18d3013a1926431bb"
+    ],
+    [
+      "line0",
+      "8821"
+    ],
+    [
+      "line1",
+      "8834"
+    ],
+    [
+      "line2",
+      "10753"
+    ],
+    [
+      "line3",
+      "10768"
+    ],
+    [
+      "wrong",
+      "152"
+    ],
+    [
+      "missed",
+      "932"
+    ],
+    [
+      "bugN",
+      "725"
+    ],
+    [
+      "bugW2",
+      "857"
+    ],
+    [
+      "bugW3",
+      "233"
+    ]
+  ],
+  "evidence_used": {
+    "B": {
+      "value": 500,
+      "source": "step3_metrics/bootstrap/B",
+      "format": "d",
+      "text": "500"
+    },
+    "M": {
+      "value": 20,
+      "source": "step3_metrics/mice/hrs_w10/M",
+      "format": "d",
+      "text": "20"
+    },
+    "agemin": {
+      "value": 50,
+      "source": "codebook_locked/scope/analysis age",
+      "format": "d",
+      "text": "50"
+    },
+    "bmax": {
+      "value": 1.02712856469691,
+      "source": "step3_metrics/bootstrap/bmax",
+      "format": ".3f",
+      "text": "1.027"
+    },
+    "bmin": {
+      "value": 0.939171457018044,
+      "source": "step3_metrics/bootstrap/bmin",
+      "format": ".3f",
+      "text": "0.939"
+    },
+    "bugN": {
+      "value": 725,
+      "source": "step2_metrics/bug/final_r1/changed",
+      "format": ",d",
+      "text": "725"
+    },
+    "c45N": {
+      "value": 16212,
+      "source": "step2_metrics/strobe/C1_45/final",
+      "format": ",d",
+      "text": "16,212"
+    },
+    "cN": {
+      "value": 12935,
+      "source": "step2_metrics/strobe/C1/final",
+      "format": ",d",
+      "text": "12,935"
+    },
+    "ccancrhi": {
+      "value": 1.99457526455115,
+      "source": "step3_metrics/mortality/charls_w1/cancr/core/hi",
+      "format": ".3f",
+      "text": "1.995"
+    },
+    "ccancrlo": {
+      "value": 1.03958228249577,
+      "source": "step3_metrics/mortality/charls_w1/cancr/core/lo",
+      "format": ".3f",
+      "text": "1.040"
+    },
+    "ccancrr": {
+      "value": 1.43997399494981,
+      "source": "step3_metrics/mortality/charls_w1/cancr/core/r",
+      "format": ".3f",
+      "text": "1.440"
+    },
+    "ccomp": {
+      "value": 1.039766918983775,
+      "source": "step4_metrics/competing/charls_w1/CSdeath/median",
+      "format": ".3f",
+      "text": "1.040"
+    },
+    "cearlyRate": {
+      "value": 0.0,
+      "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/backflag_any per known8",
+      "format": ".1%",
+      "text": "0.0%"
+    },
+    "cearlybackflag_any": {
+      "value": 0,
+      "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/backflag_any",
+      "format": ",d",
+      "text": "0"
+    },
+    "cearlyhigher": {
+      "value": 0,
+      "source": "step4_metrics/mechanism/wald/charls_w1/early higher",
+      "format": "d",
+      "text": "0"
+    },
+    "cearlyknown8": {
+      "value": 371,
+      "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/early/known8",
+      "format": ",d",
+      "text": "371"
+    },
+    "cevent": {
+      "value": 1.100319900851255,
+      "source": "step4_metrics/competing/charls_w1/CSevent/median",
+      "format": ".3f",
+      "text": "1.100"
+    },
+    "cfg": {
+      "value": 1.07386168283497,
+      "source": "step4_metrics/competing/charls_w1/FG/median",
+      "format": ".3f",
+      "text": "1.074"
+    },
+    "cfi30": {
+      "value": 1.150659045441275,
+      "source": "step4_metrics/sensitivity/charls_w1/fi30/median",
+      "format": ".3f",
+      "text": "1.151"
+    },
+    "cfibin": {
+      "value": 1.107609035056495,
+      "source": "step4_metrics/sensitivity/charls_w1/fibin/median",
+      "format": ".3f",
+      "text": "1.108"
+    },
+    "cfollowup_waves": {
+      "value": 1.169476039543426,
+      "source": "step2_metrics/models/C1/any/adjusted Poisson/followup_waves",
+      "format": ".3f",
+      "text": "1.169"
+    },
+    "charlsDepCut": {
+      "value": 10,
+      "source": "codebook_locked/incident/CHARLS/primary CES-D threshold",
+      "format": "d",
+      "text": "10"
+    },
+    "charlsIter": {
+      "value": 35,
+      "source": "step3_metrics/mice/charls_w1/iterations",
+      "format": "d",
+      "text": "35"
+    },
+    "charls_w1_2011_extdead": {
+      "value": 2873,
+      "source": "step3_metrics/mortality_window_counts/charls_w1_2011_ext/death",
+      "format": ",d",
+      "text": "2,873"
+    },
+    "charls_w1_2011dead": {
+      "value": 1660,
+      "source": "step3_metrics/mortality_window_counts/charls_w1_2011/death",
+      "format": ",d",
+      "text": "1,660"
+    },
+    "cheartcan_pct": {
+      "value": 0.722889229934138,
+      "source": "step3_metrics/mortality/charls_w1/heart/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent",
+      "format": ".1%",
+      "text": "72.3%"
+    },
+    "checks": {
+      "value": 10,
+      "source": "step3_metrics/bootstrap/checks",
+      "format": "d",
+      "text": "10"
+    },
+    "chibpcan_pct": {
+      "value": 0.9060264469852735,
+      "source": "step3_metrics/mortality/charls_w1/hibp/core/1-abs(total)/(abs(up)+abs(down)), %; proportion displayed as percent",
+      "format": ".1%",
+      "text": "90.6%"
+    },
+    "chibpdn": {
+      "value": 0.069709736316839,
+      "source": "step3_metrics/mortality/charls_w1/hibp/core/shapley10",
+      "format": ".3f",
+      "text": "0.070"
+    },
+    "chibpr": {
+      "value": 1.01204829169506,
+      "source": "step3_metrics/mortality/charls_w1/hibp/core/r",
+      "format": ".3f",
+      "text": "1.012"
+    },
+    "chibpup": {
+      "value": -0.057733447523823,
+      "source": "step3_metrics/mortality/charls_w1/hibp/core/shapley01",
+      "format": ".3f",
+      "text": "-0.058"
+    },
+    "chigh": {
+      "value": 28,
+      "source": "step4_metrics/competing/charls_w1/FG>1",
+      "format": "d",
+      "text": "28"
+    },
+    "conf": {
+      "value": 95,
+      "source": "step3_metrics/mortality/Rubin CI width and df",
+      "format": "d",
+      "text": "95"
+    },
+    "csurvivorRate": {
+      "value": 0.42632961260669733,
+      "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/backflag_any per known8",
+      "format": ".1%",
+      "text": "42.6%"
+    },
+    "csurvivorbackflag_any": {
+      "value": 6493,
+      "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/backflag_any",
+      "format": ",d",
+      "text": "6,493"
+    },
+    "csurvivorknown8": {
+      "value": 15230,
+      "source": "step1_audit_metrics/T0/CHARLS_W1/shared8_person/survivor/known8",
+      "format": ",d",
+      "text": "15,230"
+    },
+    "cut": {
+      "value": 24,
+      "source": "step1_audit_metrics/definitions/early",
+      "format": "d",
+      "text": "24"
+    },
+    "ecancrhi": {
+      "value": 1.67531558898997,
+      "source": "step3_metrics/mortality/ce/cancr/core/hi",
+      "format": ".3f",
+      "text": "1.675"
+    },
+    "ecancrlo": {
+      "value": 1.03036867166501,
+      "source": "step3_metrics/mortality/ce/cancr/core/lo",
+      "format": ".3f",
+      "text": "1.030"
+    },
+    "ecancrr": {
+      "value": 1.31384652758505,
+      "source": "step3_metrics/mortality/ce/cancr/core/r",
+      "format": ".3f",
+      "text": "1.314"
+    },
+    "ehibpdn": {
+      "value": 0.03232862364187,
+      "source": "step3_metrics/mortality/ce/hibp/core/shapley10",
+      "format": ".3f",
+      "text": "0.032"
+    },
+    "ehibpex": {
+      "value": 1.04566762767564,
+      "source": "step3_metrics/mortality/ce/hibp/core/ex",
+      "format": ".3f",
+      "text": "1.046"
+    },
+    "ehibpharm": {
+      "value": 1.46325655446273,
+      "source": "step3_metrics/mortality/ce/hibp/core/harm",
+      "format": ".3f",
+      "text": "1.463"
+    },
+    "ehibphi": {
+      "value": 1.05062657447715,
+      "source": "step3_metrics/mortality/ce/hibp/core/hi",
+      "format": ".3f",
+      "text": "1.051"
+    },
+    "ehibplo": {
+      "value": 0.954119382852218,
+      "source": "step3_metrics/mortality/ce/hibp/core/lo",
+      "format": ".3f",
+      "text": "0.954"
+    },
+    "ehibpr": {
+      "value": 1.0012108563376,
+      "source": "step3_metrics/mortality/ce/hibp/core/r",
+      "format": ".3f",
+      "text": "1.001"
+    },
+    "ehibpref": {
+      "value": 1.46148690378295,
+      "source": "step3_metrics/mortality/ce/hibp/core/ref",
+      "format": ".3f",
+      "text": "1.461"
+    },
+    "ehibpup": {
+      "value": -0.031118499799563,
+      "source": "step3_metrics/mortality/ce/hibp/core/shapley01",
+      "format": ".3f",
+      "text": "-0.031"
+    },
+    "ek1": {
+      "value": 1.0281518149874098,
+      "source": "step4_metrics/drift/ce/k1/median",
+      "format": ".3f",
+      "text": "1.028"
+    },
+    "ek2": {
+      "value": 0.978395892022409,
+      "source": "step4_metrics/drift/ce/k2/median",
+      "format": ".3f",
+      "text": "0.978"
+    },
+    "ek3": {
+      "value": 1.0280104997484,
+      "source": "step4_metrics/drift/ce/k3/median",
+      "format": ".3f",
+      "text": "1.028"
+    },
+    "extmax": {
+      "value": 2257,
+      "source": "step4_metrics/self_only/extended/max",
+      "format": ",d",
+      "text": "2,257"
+    },
+    "extmin": {
+      "value": 2250,
+      "source": "step4_metrics/self_only/extended/min",
+      "format": ",d",
+      "text": "2,250"
+    },
+    "fitConditions": {
+      "value": 8,
+      "source": "step4_metrics/simulation/fit/DGM3/n (both cohorts)",
+      "format": "d",
+      "text": "8"
+    },
+    "fitcharls_w1": {
+      "value": -0.470444539147486,
+      "source": "step4_metrics/simulation/fit/charls_w1/DGM3",
+      "format": ".3f",
+      "text": "-0.470"
+    },
+    "fithrs_w10": {
+      "value": -2.20510380514903,
+      "source": "step4_metrics/simulation/fit/hrs_w10/DGM3",
+      "format": ".3f",
+      "text": "-2.205"
+    },
+    "hMaxRHR": {
+      "value": 1.10483489940741,
+      "source": "step3_metrics/mortality/hrs_w10/shared/core/total/MaxRHR",
+      "format": ".3f",
+      "text": "1.105"
+    },
+    "hMinRHR": {
+      "value": 1.03002702746589,
+      "source": "step3_metrics/mortality/hrs_w10/shared/core/total/MinRHR",
+      "format": ".3f",
+      "text": "1.030"
+    },
+    "hN": {
+      "value": 20520,
+      "source": "step2_metrics/strobe/H10/final",
+      "format": ",d",
+      "text": "20,520"
+    },
+    "hall_f6": {
+      "value": 1.055980647921575,
+      "source": "step4_metrics/drift/hrs_w10/all_f6/median",
+      "format": ".3f",
+      "text": "1.056"
+    },
+    "hchi": {
+      "value": 6,
+      "source": "step4_metrics/ph_summary/hrs_w10/change>0",
+      "format": "d",
+      "text": "6"
+    },
+    "hcomp": {
+      "value": 1.068707692591795,
+      "source": "step4_metrics/competing/hrs_w10/CSdeath/median",
+      "format": ".3f",
+      "text": "1.069"
+    },
+    "hearlyRate": {
+      "value": 0.010186757215619695,
+      "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/backflag_any per known8",
+      "format": ".1%",
+      "text": "1.0%"
+    },
+    "hearlybackflag_any": {
+      "value": 12,
+      "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/backflag_any",
+      "format": ",d",
+      "text": "12"
+    },
+    "hearlyhigher": {
+      "value": 8,
+      "source": "step4_metrics/mechanism/wald/hrs_w10/early higher",
+      "format": "d",
+      "text": "8"
+    },
+    "hearlyknown8": {
+      "value": 1178,
+      "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/early/known8",
+      "format": ",d",
+      "text": "1,178"
+    },
+    "hearlypos": {
+      "value": 7,
+      "source": "step4_metrics/mechanism/wald/hrs_w10/CI>0",
+      "format": "d",
+      "text": "7"
+    },
+    "hevent": {
+      "value": 0.992645435298645,
+      "source": "step4_metrics/competing/hrs_w10/CSevent/median",
+      "format": ".3f",
+      "text": "0.993"
+    },
+    "hexup": {
+      "value": 8,
+      "source": "step3_metrics/mortality/hrs_w10/exclusion >1",
+      "format": "d",
+      "text": "8"
+    },
+    "hfg": {
+      "value": 0.982186749392004,
+      "source": "step4_metrics/competing/hrs_w10/FG/median",
+      "format": ".3f",
+      "text": "0.982"
+    },
+    "hfi30": {
+      "value": 0.980632300174535,
+      "source": "step4_metrics/sensitivity/hrs_w10/fi30/median",
+      "format": ".3f",
+      "text": "0.981"
+    },
+    "hfibin": {
+      "value": 0.9814636186444485,
+      "source": "step4_metrics/sensitivity/hrs_w10/fibin/median",
+      "format": ".3f",
+      "text": "0.981"
+    },
+    "hfollowup_waves": {
+      "value": 1.1352190973256178,
+      "source": "step2_metrics/models/H10/any/adjusted Poisson/followup_waves",
+      "format": ".3f",
+      "text": "1.135"
+    },
+    "hlow": {
+      "value": 27,
+      "source": "step4_metrics/competing/hrs_w10/FG<1",
+      "format": "d",
+      "text": "27"
+    },
+    "hlunghi": {
+      "value": 1.13901918407295,
+      "source": "step3_metrics/mortality/hrs_w10/lung/core/hi",
+      "format": ".3f",
+      "text": "1.139"
+    },
+    "hlunglo": {
+      "value": 1.07167655472114,
+      "source": "step3_metrics/mortality/hrs_w10/lung/core/lo",
+      "format": ".3f",
+      "text": "1.072"
+    },
+    "hlungr": {
+      "value": 1.10483489940741,
+      "source": "step3_metrics/mortality/hrs_w10/lung/core/r",
+      "format": ".3f",
+      "text": "1.105"
+    },
+    "hrsDepCut": {
+      "value": 3,
+      "source": "codebook_locked/incident/HRS/primary CES-D threshold",
+      "format": "d",
+      "text": "3"
+    },
+    "hrsIter": {
+      "value": 20,
+      "source": "step3_metrics/mice/hrs_w10/iterations",
+      "format": "d",
+      "text": "20"
+    },
+    "hsurvivorRate": {
+      "value": 0.13298808386545327,
+      "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/backflag_any per known8",
+      "format": ".1%",
+      "text": "13.3%"
+    },
+    "hsurvivorbackflag_any": {
+      "value": 2645,
+      "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/backflag_any",
+      "format": ",d",
+      "text": "2,645"
+    },
+    "hsurvivorknown8": {
+      "value": 19889,
+      "source": "step1_audit_metrics/T0/HRS_W10/shared8_person/survivor/known8",
+      "format": ",d",
+      "text": "19,889"
+    },
+    "items": {
+      "value": 28,
+      "source": "step3_metrics/fi/items length",
+      "format": "d",
+      "text": "28"
+    },
+    "line0": {
+      "value": 8821,
+      "source": "step2_metrics/bug/source_lines/0",
+      "format": "d",
+      "text": "8821"
+    },
+    "line1": {
+      "value": 8834,
+      "source": "step2_metrics/bug/source_lines/1",
+      "format": "d",
+      "text": "8834"
+    },
+    "line2": {
+      "value": 10753,
+      "source": "step2_metrics/bug/source_lines/2",
+      "format": "d",
+      "text": "10753"
+    },
+    "line3": {
+      "value": 10768,
+      "source": "step2_metrics/bug/source_lines/3",
+      "format": "d",
+      "text": "10768"
+    },
+    "missed": {
+      "value": 932,
+      "source": "step2_metrics/bug/distinct_people_missed",
+      "format": ",d",
+      "text": "932"
+    },
+    "ncomb": {
+      "value": 32,
+      "source": "step4_metrics/competing/one cohort/FG/grid",
+      "format": "d",
+      "text": "32"
+    },
+    "nshared": {
+      "value": 8,
+      "source": "step2_metrics/rates/shared disease matrix",
+      "format": "d",
+      "text": "8"
+    },
+    "offmax": {
+      "value": 10891,
+      "source": "step4_metrics/self_only/official/max",
+      "format": ",d",
+      "text": "10,891"
+    },
+    "offmin": {
+      "value": 10824,
+      "source": "step4_metrics/self_only/official/min",
+      "format": ",d",
+      "text": "10,824"
+    },
+    "prev": {
+      "value": 0.25,
+      "source": "step4_metrics/simulation grid/p0",
+      "format": ".2f",
+      "text": "0.25"
+    },
+    "proxy5_pct": {
+      "value": 0.9040208877284596,
+      "source": "step4_metrics/proxy_observation/5; proportion displayed as percent",
+      "format": ".1%",
+      "text": "90.4%"
+    },
+    "proxy6_pct": {
+      "value": 0.9118568232662193,
+      "source": "step4_metrics/proxy_observation/6; proportion displayed as percent",
+      "format": ".1%",
+      "text": "91.2%"
+    },
+    "required": {
+      "value": 23,
+      "source": "step3_metrics/fi/required",
+      "format": "d",
+      "text": "23"
+    },
+    "rhat": {
+      "value": 1.0178867184044,
+      "source": "step3_metrics/mice/max Rhat",
+      "format": ".3f",
+      "text": "1.018"
+    },
+    "runs": {
+      "value": 99300,
+      "source": "step4_metrics/simulation/repetitions",
+      "format": ",d",
+      "text": "99,300"
+    },
+    "simN": {
+      "value": 15000,
+      "source": "step4_metrics/simulation grid/N",
+      "format": ",d",
+      "text": "15,000"
+    },
+    "strictFI": {
+      "value": 0.3,
+      "source": "step4_metrics/tables/step4d_sensitivity_stress_matrix/test/fi30 (hundredths); checked against Step 4 FI v2 threshold",
+      "format": ".2f",
+      "text": "0.30"
+    },
+    "threshold": {
+      "value": 0.25,
+      "source": "codebook_locked/FI/score",
+      "format": ".2f",
+      "text": "0.25"
+    },
+    "timeLate": {
+      "value": 120,
+      "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w7/period",
+      "format": "d",
+      "text": "120"
+    },
+    "timeMiddle": {
+      "value": 72,
+      "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period",
+      "format": "d",
+      "text": "72"
+    },
+    "timeStart": {
+      "value": 0,
+      "source": "step4_metrics/tables/step4a_time_split_mortality/hrs_w10/period",
+      "format": "d",
+      "text": "0"
+    },
+    "truehr": {
+      "value": 1.5,
+      "source": "step4_metrics/simulation grid/trueHR",
+      "format": ".2f",
+      "text": "1.50"
+    },
+    "wMaxRHR": {
+      "value": 1.1601761721533,
+      "source": "step3_metrics/mortality/hrs_w7/shared/core/total/MaxRHR",
+      "format": ".3f",
+      "text": "1.160"
+    },
+    "wMinRHR": {
+      "value": 1.0284255928957,
+      "source": "step3_metrics/mortality/hrs_w7/shared/core/total/MinRHR",
+      "format": ".3f",
+      "text": "1.028"
+    },
+    "wN": {
+      "value": 18996,
+      "source": "step2_metrics/strobe/H7/final",
+      "format": ",d",
+      "text": "18,996"
+    },
+    "wall_f6": {
+      "value": 1.06332384813351,
+      "source": "step4_metrics/drift/hrs_w7/all_f6/median",
+      "format": ".3f",
+      "text": "1.063"
+    },
+    "wchi": {
+      "value": 7,
+      "source": "step4_metrics/ph_summary/hrs_w7/change>0",
+      "format": "d",
+      "text": "7"
+    },
+    "wcomp": {
+      "value": 1.07782080794781,
+      "source": "step4_metrics/competing/hrs_w7/CSdeath/median",
+      "format": ".3f",
+      "text": "1.078"
+    },
+    "wearlyRate": {
+      "value": 0.0,
+      "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/backflag_any per known8",
+      "format": ".1%",
+      "text": "0.0%"
+    },
+    "wearlybackflag_any": {
+      "value": 0,
+      "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/backflag_any",
+      "format": ",d",
+      "text": "0"
+    },
+    "wearlyhigher": {
+      "value": 8,
+      "source": "step4_metrics/mechanism/wald/hrs_w7/early higher",
+      "format": "d",
+      "text": "8"
+    },
+    "wearlyknown8": {
+      "value": 1209,
+      "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/early/known8",
+      "format": ",d",
+      "text": "1,209"
+    },
+    "wearlypos": {
+      "value": 7,
+      "source": "step4_metrics/mechanism/wald/hrs_w7/CI>0",
+      "format": "d",
+      "text": "7"
+    },
+    "wevent": {
+      "value": 1.0022690787083894,
+      "source": "step4_metrics/competing/hrs_w7/CSevent/median",
+      "format": ".3f",
+      "text": "1.002"
+    },
+    "wexup": {
+      "value": 8,
+      "source": "step3_metrics/mortality/hrs_w7/exclusion >1",
+      "format": "d",
+      "text": "8"
+    },
+    "wfg": {
+      "value": 0.9735610551982126,
+      "source": "step4_metrics/competing/hrs_w7/FG/median",
+      "format": ".3f",
+      "text": "0.974"
+    },
+    "wfi30": {
+      "value": 0.9732539017725546,
+      "source": "step4_metrics/sensitivity/hrs_w7/fi30/median",
+      "format": ".3f",
+      "text": "0.973"
+    },
+    "wfibin": {
+      "value": 0.970844607458456,
+      "source": "step4_metrics/sensitivity/hrs_w7/fibin/median",
+      "format": ".3f",
+      "text": "0.971"
+    },
+    "wfollowup_waves": {
+      "value": 1.1018041182330491,
+      "source": "step2_metrics/models/H7/any/adjusted Poisson/followup_waves",
+      "format": ".3f",
+      "text": "1.102"
+    },
+    "wlow": {
+      "value": 29,
+      "source": "step4_metrics/competing/hrs_w7/FG<1",
+      "format": "d",
+      "text": "29"
+    },
+    "wlungharm": {
+      "value": 1.94074454674575,
+      "source": "step3_metrics/mortality/hrs_w7/lung/core/harm",
+      "format": ".3f",
+      "text": "1.941"
+    },
+    "wlunghi": {
+      "value": 1.20143157528917,
+      "source": "step3_metrics/mortality/hrs_w7/lung/core/hi",
+      "format": ".3f",
+      "text": "1.201"
+    },
+    "wlunglo": {
+      "value": 1.12033741922283,
+      "source": "step3_metrics/mortality/hrs_w7/lung/core/lo",
+      "format": ".3f",
+      "text": "1.120"
+    },
+    "wlungr": {
+      "value": 1.1601761721533,
+      "source": "step3_metrics/mortality/hrs_w7/lung/core/r",
+      "format": ".3f",
+      "text": "1.160"
+    },
+    "wlungref": {
+      "value": 1.67280159110982,
+      "source": "step3_metrics/mortality/hrs_w7/lung/core/ref",
+      "format": ".3f",
+      "text": "1.673"
+    },
+    "wrong": {
+      "value": 152,
+      "source": "step2_metrics/bug/distinct_people_wrong",
+      "format": ",d",
+      "text": "152"
+    },
+    "wsurvivorRate": {
+      "value": 0.16451577919965296,
+      "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/backflag_any per known8",
+      "format": ".1%",
+      "text": "16.5%"
+    },
+    "wsurvivorbackflag_any": {
+      "value": 3034,
+      "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/backflag_any",
+      "format": ",d",
+      "text": "3,034"
+    },
+    "wsurvivorknown8": {
+      "value": 18442,
+      "source": "step1_audit_metrics/T0/HRS_W7/shared8_person/survivor/known8",
+      "format": ",d",
+      "text": "18,442"
+    }
+  },
+  "table_cell_cross_checks": [
+    {
+      "key": "hN",
+      "cell": "H10 group headers",
+      "rendered": "20,520"
+    },
+    {
+      "key": "wN",
+      "cell": "H7 group headers",
+      "rendered": "18,996"
+    },
+    {
+      "key": "cN",
+      "cell": "C1 group headers",
+      "rendered": "12,935"
+    },
+    {
+      "key": "hhibpref",
+      "cell": "HRS 2010/3/4",
+      "rendered": "1.329"
+    },
+    {
+      "key": "hhibpharm",
+      "cell": "HRS 2010/3/5",
+      "rendered": "1.369"
+    },
+    {
+      "key": "hhibpr",
+      "cell": "HRS 2010/F3",
+      "rendered": "1.030"
+    },
+    {
+      "key": "hhibplo",
+      "cell": "HRS 2010/F3",
+      "rendered": "1.010"
+    },
+    {
+      "key": "hhibphi",
+      "cell": "HRS 2010/F3",
+      "rendered": "1.051"
+    },
+    {
+      "key": "hdiabref",
+      "cell": "HRS 2010/4/4",
+      "rendered": "1.485"
+    },
+    {
+      "key": "hdiabharm",
+      "cell": "HRS 2010/4/5",
+      "rendered": "1.538"
+    },
+    {
+      "key": "hdiabr",
+      "cell": "HRS 2010/F4",
+      "rendered": "1.036"
+    },
+    {
+      "key": "hdiablo",
+      "cell": "HRS 2010/F4",
+      "rendered": "1.018"
+    },
+    {
+      "key": "hdiabhi",
+      "cell": "HRS 2010/F4",
+      "rendered": "1.053"
+    },
+    {
+      "key": "hheartref",
+      "cell": "HRS 2010/5/4",
+      "rendered": "1.535"
+    },
+    {
+      "key": "hheartharm",
+      "cell": "HRS 2010/5/5",
+      "rendered": "1.618"
+    },
+    {
+      "key": "hheartr",
+      "cell": "HRS 2010/F5",
+      "rendered": "1.054"
+    },
+    {
+      "key": "hheartlo",
+      "cell": "HRS 2010/F5",
+      "rendered": "1.038"
+    },
+    {
+      "key": "hhearthi",
+      "cell": "HRS 2010/F5",
+      "rendered": "1.071"
+    },
+    {
+      "key": "hstrokref",
+      "cell": "HRS 2010/6/4",
+      "rendered": "1.751"
+    },
+    {
+      "key": "hstrokharm",
+      "cell": "HRS 2010/6/5",
+      "rendered": "1.817"
+    },
+    {
+      "key": "hstrokr",
+      "cell": "HRS 2010/F6",
+      "rendered": "1.038"
+    },
+    {
+      "key": "hstroklo",
+      "cell": "HRS 2010/F6",
+      "rendered": "1.019"
+    },
+    {
+      "key": "hstrokhi",
+      "cell": "HRS 2010/F6",
+      "rendered": "1.057"
+    },
+    {
+      "key": "hlungref",
+      "cell": "HRS 2010/7/4",
+      "rendered": "1.752"
+    },
+    {
+      "key": "hlungharm",
+      "cell": "HRS 2010/7/5",
+      "rendered": "1.936"
+    },
+    {
+      "key": "hlungr",
+      "cell": "HRS 2010/F7",
+      "rendered": "1.105"
+    },
+    {
+      "key": "hlunglo",
+      "cell": "HRS 2010/F7",
+      "rendered": "1.072"
+    },
+    {
+      "key": "hlunghi",
+      "cell": "HRS 2010/F7",
+      "rendered": "1.139"
+    },
+    {
+      "key": "harthrref",
+      "cell": "HRS 2010/8/4",
+      "rendered": "1.112"
+    },
+    {
+      "key": "harthrharm",
+      "cell": "HRS 2010/8/5",
+      "rendered": "1.184"
+    },
+    {
+      "key": "harthrr",
+      "cell": "HRS 2010/F8",
+      "rendered": "1.064"
+    },
+    {
+      "key": "harthrlo",
+      "cell": "HRS 2010/F8",
+      "rendered": "1.043"
+    },
+    {
+      "key": "harthrhi",
+      "cell": "HRS 2010/F8",
+      "rendered": "1.086"
+    },
+    {
+      "key": "hcancrref",
+      "cell": "HRS 2010/9/4",
+      "rendered": "1.308"
+    },
+    {
+      "key": "hcancrharm",
+      "cell": "HRS 2010/9/5",
+      "rendered": "1.383"
+    },
+    {
+      "key": "hcancrr",
+      "cell": "HRS 2010/F9",
+      "rendered": "1.058"
+    },
+    {
+      "key": "hcancrlo",
+      "cell": "HRS 2010/F9",
+      "rendered": "1.039"
+    },
+    {
+      "key": "hcancrhi",
+      "cell": "HRS 2010/F9",
+      "rendered": "1.077"
+    },
+    {
+      "key": "hpsychref",
+      "cell": "HRS 2010/10/4",
+      "rendered": "1.358"
+    },
+    {
+      "key": "hpsychharm",
+      "cell": "HRS 2010/10/5",
+      "rendered": "1.472"
+    },
+    {
+      "key": "hpsychr",
+      "cell": "HRS 2010/F10",
+      "rendered": "1.084"
+    },
+    {
+      "key": "hpsychlo",
+      "cell": "HRS 2010/F10",
+      "rendered": "1.057"
+    },
+    {
+      "key": "hpsychhi",
+      "cell": "HRS 2010/F10",
+      "rendered": "1.111"
+    },
+    {
+      "key": "whibpref",
+      "cell": "HRS 2004/3/4",
+      "rendered": "1.292"
+    },
+    {
+      "key": "whibpharm",
+      "cell": "HRS 2004/3/5",
+      "rendered": "1.336"
+    },
+    {
+      "key": "whibpr",
+      "cell": "HRS 2004/F3",
+      "rendered": "1.033"
+    },
+    {
+      "key": "whibplo",
+      "cell": "HRS 2004/F3",
+      "rendered": "1.016"
+    },
+    {
+      "key": "whibphi",
+      "cell": "HRS 2004/F3",
+      "rendered": "1.051"
+    },
+    {
+      "key": "wdiabref",
+      "cell": "HRS 2004/4/4",
+      "rendered": "1.610"
+    },
+    {
+      "key": "wdiabharm",
+      "cell": "HRS 2004/4/5",
+      "rendered": "1.656"
+    },
+    {
+      "key": "wdiabr",
+      "cell": "HRS 2004/F4",
+      "rendered": "1.028"
+    },
+    {
+      "key": "wdiablo",
+      "cell": "HRS 2004/F4",
+      "rendered": "1.012"
+    },
+    {
+      "key": "wdiabhi",
+      "cell": "HRS 2004/F4",
+      "rendered": "1.045"
+    },
+    {
+      "key": "wheartref",
+      "cell": "HRS 2004/5/4",
+      "rendered": "1.493"
+    },
+    {
+      "key": "wheartharm",
+      "cell": "HRS 2004/5/5",
+      "rendered": "1.618"
+    },
+    {
+      "key": "wheartr",
+      "cell": "HRS 2004/F5",
+      "rendered": "1.084"
+    },
+    {
+      "key": "wheartlo",
+      "cell": "HRS 2004/F5",
+      "rendered": "1.063"
+    },
+    {
+      "key": "whearthi",
+      "cell": "HRS 2004/F5",
+      "rendered": "1.105"
+    },
+    {
+      "key": "wstrokref",
+      "cell": "HRS 2004/6/4",
+      "rendered": "1.723"
+    },
+    {
+      "key": "wstrokharm",
+      "cell": "HRS 2004/6/5",
+      "rendered": "1.803"
+    },
+    {
+      "key": "wstrokr",
+      "cell": "HRS 2004/F6",
+      "rendered": "1.047"
+    },
+    {
+      "key": "wstroklo",
+      "cell": "HRS 2004/F6",
+      "rendered": "1.025"
+    },
+    {
+      "key": "wstrokhi",
+      "cell": "HRS 2004/F6",
+      "rendered": "1.069"
+    },
+    {
+      "key": "wlungref",
+      "cell": "HRS 2004/7/4",
+      "rendered": "1.673"
+    },
+    {
+      "key": "wlungharm",
+      "cell": "HRS 2004/7/5",
+      "rendered": "1.941"
+    },
+    {
+      "key": "wlungr",
+      "cell": "HRS 2004/F7",
+      "rendered": "1.160"
+    },
+    {
+      "key": "wlunglo",
+      "cell": "HRS 2004/F7",
+      "rendered": "1.120"
+    },
+    {
+      "key": "wlunghi",
+      "cell": "HRS 2004/F7",
+      "rendered": "1.201"
+    },
+    {
+      "key": "warthrref",
+      "cell": "HRS 2004/8/4",
+      "rendered": "1.130"
+    },
+    {
+      "key": "warthrharm",
+      "cell": "HRS 2004/8/5",
+      "rendered": "1.218"
+    },
+    {
+      "key": "warthrr",
+      "cell": "HRS 2004/F8",
+      "rendered": "1.078"
+    },
+    {
+      "key": "warthrlo",
+      "cell": "HRS 2004/F8",
+      "rendered": "1.057"
+    },
+    {
+      "key": "warthrhi",
+      "cell": "HRS 2004/F8",
+      "rendered": "1.100"
+    },
+    {
+      "key": "wcancrref",
+      "cell": "HRS 2004/9/4",
+      "rendered": "1.260"
+    },
+    {
+      "key": "wcancrharm",
+      "cell": "HRS 2004/9/5",
+      "rendered": "1.321"
+    },
+    {
+      "key": "wcancrr",
+      "cell": "HRS 2004/F9",
+      "rendered": "1.048"
+    },
+    {
+      "key": "wcancrlo",
+      "cell": "HRS 2004/F9",
+      "rendered": "1.030"
+    },
+    {
+      "key": "wcancrhi",
+      "cell": "HRS 2004/F9",
+      "rendered": "1.067"
+    },
+    {
+      "key": "wpsychref",
+      "cell": "HRS 2004/10/4",
+      "rendered": "1.364"
+    },
+    {
+      "key": "wpsychharm",
+      "cell": "HRS 2004/10/5",
+      "rendered": "1.550"
+    },
+    {
+      "key": "wpsychr",
+      "cell": "HRS 2004/F10",
+      "rendered": "1.137"
+    },
+    {
+      "key": "wpsychlo",
+      "cell": "HRS 2004/F10",
+      "rendered": "1.102"
+    },
+    {
+      "key": "wpsychhi",
+      "cell": "HRS 2004/F10",
+      "rendered": "1.172"
+    },
+    {
+      "key": "chibpref",
+      "cell": "China official/3/4",
+      "rendered": "1.458"
+    },
+    {
+      "key": "chibpharm",
+      "cell": "China official/3/5",
+      "rendered": "1.476"
+    },
+    {
+      "key": "chibpr",
+      "cell": "China official/F3",
+      "rendered": "1.012"
+    },
+    {
+      "key": "chibplo",
+      "cell": "China official/F3",
+      "rendered": "0.954"
+    },
+    {
+      "key": "chibphi",
+      "cell": "China official/F3",
+      "rendered": "1.074"
+    },
+    {
+      "key": "cdiabref",
+      "cell": "China official/4/4",
+      "rendered": "1.836"
+    },
+    {
+      "key": "cdiabharm",
+      "cell": "China official/4/5",
+      "rendered": "1.754"
+    },
+    {
+      "key": "cdiabr",
+      "cell": "China official/F4",
+      "rendered": "0.955"
+    },
+    {
+      "key": "cdiablo",
+      "cell": "China official/F4",
+      "rendered": "0.862"
+    },
+    {
+      "key": "cdiabhi",
+      "cell": "China official/F4",
+      "rendered": "1.059"
+    },
+    {
+      "key": "cheartref",
+      "cell": "China official/5/4",
+      "rendered": "1.387"
+    },
+    {
+      "key": "cheartharm",
+      "cell": "China official/5/5",
+      "rendered": "1.469"
+    },
+    {
+      "key": "cheartr",
+      "cell": "China official/F5",
+      "rendered": "1.059"
+    },
+    {
+      "key": "cheartlo",
+      "cell": "China official/F5",
+      "rendered": "0.976"
+    },
+    {
+      "key": "chearthi",
+      "cell": "China official/F5",
+      "rendered": "1.149"
+    },
+    {
+      "key": "cstrokref",
+      "cell": "China official/6/4",
+      "rendered": "2.237"
+    },
+    {
+      "key": "cstrokharm",
+      "cell": "China official/6/5",
+      "rendered": "2.114"
+    },
+    {
+      "key": "cstrokr",
+      "cell": "China official/F6",
+      "rendered": "0.945"
+    },
+    {
+      "key": "cstroklo",
+      "cell": "China official/F6",
+      "rendered": "0.819"
+    },
+    {
+      "key": "cstrokhi",
+      "cell": "China official/F6",
+      "rendered": "1.091"
+    },
+    {
+      "key": "clungref",
+      "cell": "China official/7/4",
+      "rendered": "1.574"
+    },
+    {
+      "key": "clungharm",
+      "cell": "China official/7/5",
+      "rendered": "1.658"
+    },
+    {
+      "key": "clungr",
+      "cell": "China official/F7",
+      "rendered": "1.053"
+    },
+    {
+      "key": "clunglo",
+      "cell": "China official/F7",
+      "rendered": "0.972"
+    },
+    {
+      "key": "clunghi",
+      "cell": "China official/F7",
+      "rendered": "1.142"
+    },
+    {
+      "key": "carthrref",
+      "cell": "China official/8/4",
+      "rendered": "0.938"
+    },
+    {
+      "key": "carthrharm",
+      "cell": "China official/8/5",
+      "rendered": "1.020"
+    },
+    {
+      "key": "carthrr",
+      "cell": "China official/F8",
+      "rendered": "1.087"
+    },
+    {
+      "key": "carthrlo",
+      "cell": "China official/F8",
+      "rendered": "1.006"
+    },
+    {
+      "key": "carthrhi",
+      "cell": "China official/F8",
+      "rendered": "1.174"
+    },
+    {
+      "key": "ccancrref",
+      "cell": "China official/9/4",
+      "rendered": "1.979"
+    },
+    {
+      "key": "ccancrharm",
+      "cell": "China official/9/5",
+      "rendered": "2.849"
+    },
+    {
+      "key": "ccancrr",
+      "cell": "China official/F9",
+      "rendered": "1.440"
+    },
+    {
+      "key": "ccancrlo",
+      "cell": "China official/F9",
+      "rendered": "1.040"
+    },
+    {
+      "key": "ccancrhi",
+      "cell": "China official/F9",
+      "rendered": "1.995"
+    },
+    {
+      "key": "cpsychref",
+      "cell": "China official/10/4",
+      "rendered": "1.847"
+    },
+    {
+      "key": "cpsychharm",
+      "cell": "China official/10/5",
+      "rendered": "1.963"
+    },
+    {
+      "key": "cpsychr",
+      "cell": "China official/F10",
+      "rendered": "1.063"
+    },
+    {
+      "key": "cpsychlo",
+      "cell": "China official/F10",
+      "rendered": "0.827"
+    },
+    {
+      "key": "cpsychhi",
+      "cell": "China official/F10",
+      "rendered": "1.366"
+    },
+    {
+      "key": "ehibpref",
+      "cell": "China extended/3/4",
+      "rendered": "1.461"
+    },
+    {
+      "key": "ehibpharm",
+      "cell": "China extended/3/5",
+      "rendered": "1.463"
+    },
+    {
+      "key": "ehibpr",
+      "cell": "China extended/F3",
+      "rendered": "1.001"
+    },
+    {
+      "key": "ehibplo",
+      "cell": "China extended/F3",
+      "rendered": "0.954"
+    },
+    {
+      "key": "ehibphi",
+      "cell": "China extended/F3",
+      "rendered": "1.051"
+    },
+    {
+      "key": "ediabref",
+      "cell": "China extended/4/4",
+      "rendered": "1.899"
+    },
+    {
+      "key": "ediabharm",
+      "cell": "China extended/4/5",
+      "rendered": "1.894"
+    },
+    {
+      "key": "ediabr",
+      "cell": "China extended/F4",
+      "rendered": "0.997"
+    },
+    {
+      "key": "ediablo",
+      "cell": "China extended/F4",
+      "rendered": "0.918"
+    },
+    {
+      "key": "ediabhi",
+      "cell": "China extended/F4",
+      "rendered": "1.083"
+    },
+    {
+      "key": "eheartref",
+      "cell": "China extended/5/4",
+      "rendered": "1.362"
+    },
+    {
+      "key": "eheartharm",
+      "cell": "China extended/5/5",
+      "rendered": "1.405"
+    },
+    {
+      "key": "eheartr",
+      "cell": "China extended/F5",
+      "rendered": "1.031"
+    },
+    {
+      "key": "eheartlo",
+      "cell": "China extended/F5",
+      "rendered": "0.962"
+    },
+    {
+      "key": "ehearthi",
+      "cell": "China extended/F5",
+      "rendered": "1.106"
+    },
+    {
+      "key": "estrokref",
+      "cell": "China extended/6/4",
+      "rendered": "2.126"
+    },
+    {
+      "key": "estrokharm",
+      "cell": "China extended/6/5",
+      "rendered": "2.008"
+    },
+    {
+      "key": "estrokr",
+      "cell": "China extended/F6",
+      "rendered": "0.944"
+    },
+    {
+      "key": "estroklo",
+      "cell": "China extended/F6",
+      "rendered": "0.839"
+    },
+    {
+      "key": "estrokhi",
+      "cell": "China extended/F6",
+      "rendered": "1.064"
+    },
+    {
+      "key": "elungref",
+      "cell": "China extended/7/4",
+      "rendered": "1.477"
+    },
+    {
+      "key": "elungharm",
+      "cell": "China extended/7/5",
+      "rendered": "1.573"
+    },
+    {
+      "key": "elungr",
+      "cell": "China extended/F7",
+      "rendered": "1.065"
+    },
+    {
+      "key": "elunglo",
+      "cell": "China extended/F7",
+      "rendered": "0.991"
+    },
+    {
+      "key": "elunghi",
+      "cell": "China extended/F7",
+      "rendered": "1.144"
+    },
+    {
+      "key": "earthrref",
+      "cell": "China extended/8/4",
+      "rendered": "0.988"
+    },
+    {
+      "key": "earthrharm",
+      "cell": "China extended/8/5",
+      "rendered": "1.053"
+    },
+    {
+      "key": "earthrr",
+      "cell": "China extended/F8",
+      "rendered": "1.066"
+    },
+    {
+      "key": "earthrlo",
+      "cell": "China extended/F8",
+      "rendered": "1.001"
+    },
+    {
+      "key": "earthrhi",
+      "cell": "China extended/F8",
+      "rendered": "1.136"
+    },
+    {
+      "key": "ecancrref",
+      "cell": "China extended/9/4",
+      "rendered": "1.681"
+    },
+    {
+      "key": "ecancrharm",
+      "cell": "China extended/9/5",
+      "rendered": "2.209"
+    },
+    {
+      "key": "ecancrr",
+      "cell": "China extended/F9",
+      "rendered": "1.314"
+    },
+    {
+      "key": "ecancrlo",
+      "cell": "China extended/F9",
+      "rendered": "1.030"
+    },
+    {
+      "key": "ecancrhi",
+      "cell": "China extended/F9",
+      "rendered": "1.675"
+    },
+    {
+      "key": "epsychref",
+      "cell": "China extended/10/4",
+      "rendered": "1.638"
+    },
+    {
+      "key": "epsychharm",
+      "cell": "China extended/10/5",
+      "rendered": "1.678"
+    },
+    {
+      "key": "epsychr",
+      "cell": "China extended/F10",
+      "rendered": "1.025"
+    },
+    {
+      "key": "epsychlo",
+      "cell": "China extended/F10",
+      "rendered": "0.825"
+    },
+    {
+      "key": "epsychhi",
+      "cell": "China extended/F10",
+      "rendered": "1.272"
+    },
+    {
+      "key": "hMinRHR",
+      "cell": "HRS 2010/shared diseases/minimum",
+      "rendered": "1.030"
+    },
+    {
+      "key": "hMaxRHR",
+      "cell": "HRS 2010/shared diseases/maximum",
+      "rendered": "1.105"
+    },
+    {
+      "key": "wMinRHR",
+      "cell": "HRS 2004/shared diseases/minimum",
+      "rendered": "1.028"
+    },
+    {
+      "key": "wMaxRHR",
+      "cell": "HRS 2004/shared diseases/maximum",
+      "rendered": "1.160"
+    },
+    {
+      "key": "chibpup",
+      "cell": "Directions 2/3/2",
+      "rendered": "-0.058"
+    },
+    {
+      "key": "chibpdn",
+      "cell": "Directions 2/3/3",
+      "rendered": "0.070"
+    },
+    {
+      "key": "chibpcan",
+      "cell": "Directions 2/3/5",
+      "rendered": "90.6"
+    },
+    {
+      "key": "cdiabup",
+      "cell": "Directions 2/4/2",
+      "rendered": "-0.128"
+    },
+    {
+      "key": "cdiabdn",
+      "cell": "Directions 2/4/3",
+      "rendered": "0.083"
+    },
+    {
+      "key": "cdiabcan",
+      "cell": "Directions 2/4/5",
+      "rendered": "78.3"
+    },
+    {
+      "key": "cheartup",
+      "cell": "Directions 2/5/2",
+      "rendered": "-0.075"
+    },
+    {
+      "key": "cheartdn",
+      "cell": "Directions 2/5/3",
+      "rendered": "0.132"
+    },
+    {
+      "key": "cheartcan",
+      "cell": "Directions 2/5/5",
+      "rendered": "72.3"
+    },
+    {
+      "key": "cstrokup",
+      "cell": "Directions 2/6/2",
+      "rendered": "-0.155"
+    },
+    {
+      "key": "cstrokdn",
+      "cell": "Directions 2/6/3",
+      "rendered": "0.099"
+    },
+    {
+      "key": "cstrokcan",
+      "cell": "Directions 2/6/5",
+      "rendered": "77.7"
+    },
+    {
+      "key": "clungup",
+      "cell": "Directions 2/7/2",
+      "rendered": "-0.106"
+    },
+    {
+      "key": "clungdn",
+      "cell": "Directions 2/7/3",
+      "rendered": "0.158"
+    },
+    {
+      "key": "clungcan",
+      "cell": "Directions 2/7/5",
+      "rendered": "80.4"
+    },
+    {
+      "key": "carthrup",
+      "cell": "Directions 2/8/2",
+      "rendered": "-0.118"
+    },
+    {
+      "key": "carthrdn",
+      "cell": "Directions 2/8/3",
+      "rendered": "0.201"
+    },
+    {
+      "key": "carthrcan",
+      "cell": "Directions 2/8/5",
+      "rendered": "74.0"
+    },
+    {
+      "key": "ccancrup",
+      "cell": "Directions 2/9/2",
+      "rendered": "-0.021"
+    },
+    {
+      "key": "ccancrdn",
+      "cell": "Directions 2/9/3",
+      "rendered": "0.386"
+    },
+    {
+      "key": "ccancrcan",
+      "cell": "Directions 2/9/5",
+      "rendered": "10.4"
+    },
+    {
+      "key": "cpsychup",
+      "cell": "Directions 2/10/2",
+      "rendered": "-0.097"
+    },
+    {
+      "key": "cpsychdn",
+      "cell": "Directions 2/10/3",
+      "rendered": "0.159"
+    },
+    {
+      "key": "cpsychcan",
+      "cell": "Directions 2/10/5",
+      "rendered": "76.1"
+    },
+    {
+      "key": "ehibpup",
+      "cell": "Directions 3/3/2",
+      "rendered": "-0.031"
+    },
+    {
+      "key": "ehibpdn",
+      "cell": "Directions 3/3/3",
+      "rendered": "0.032"
+    },
+    {
+      "key": "ehibpcan",
+      "cell": "Directions 3/3/5",
+      "rendered": "98.1"
+    },
+    {
+      "key": "ediabup",
+      "cell": "Directions 3/4/2",
+      "rendered": "-0.088"
+    },
+    {
+      "key": "ediabdn",
+      "cell": "Directions 3/4/3",
+      "rendered": "0.085"
+    },
+    {
+      "key": "ediabcan",
+      "cell": "Directions 3/4/5",
+      "rendered": "98.4"
+    },
+    {
+      "key": "eheartup",
+      "cell": "Directions 3/5/2",
+      "rendered": "-0.051"
+    },
+    {
+      "key": "eheartdn",
+      "cell": "Directions 3/5/3",
+      "rendered": "0.082"
+    },
+    {
+      "key": "eheartcan",
+      "cell": "Directions 3/5/5",
+      "rendered": "76.5"
+    },
+    {
+      "key": "estrokup",
+      "cell": "Directions 3/6/2",
+      "rendered": "-0.094"
+    },
+    {
+      "key": "estrokdn",
+      "cell": "Directions 3/6/3",
+      "rendered": "0.037"
+    },
+    {
+      "key": "estrokcan",
+      "cell": "Directions 3/6/5",
+      "rendered": "56.1"
+    },
+    {
+      "key": "elungup",
+      "cell": "Directions 3/7/2",
+      "rendered": "-0.096"
+    },
+    {
+      "key": "elungdn",
+      "cell": "Directions 3/7/3",
+      "rendered": "0.159"
+    },
+    {
+      "key": "elungcan",
+      "cell": "Directions 3/7/5",
+      "rendered": "75.4"
+    },
+    {
+      "key": "earthrup",
+      "cell": "Directions 3/8/2",
+      "rendered": "-0.079"
+    },
+    {
+      "key": "earthrdn",
+      "cell": "Directions 3/8/3",
+      "rendered": "0.144"
+    },
+    {
+      "key": "earthrcan",
+      "cell": "Directions 3/8/5",
+      "rendered": "71.1"
+    },
+    {
+      "key": "ecancrup",
+      "cell": "Directions 3/9/2",
+      "rendered": "0.067"
+    },
+    {
+      "key": "ecancrdn",
+      "cell": "Directions 3/9/3",
+      "rendered": "0.206"
+    },
+    {
+      "key": "ecancrcan",
+      "cell": "Directions 3/9/5",
+      "rendered": "0.0"
+    },
+    {
+      "key": "epsychup",
+      "cell": "Directions 3/10/2",
+      "rendered": "-0.075"
+    },
+    {
+      "key": "epsychdn",
+      "cell": "Directions 3/10/3",
+      "rendered": "0.099"
+    },
+    {
+      "key": "epsychcan",
+      "cell": "Directions 3/10/5",
+      "rendered": "86.1"
+    },
+    {
+      "key": "cheartcan_pct",
+      "cell": "Table 2/cancellation/heart",
+      "rendered": "72.3%"
+    },
+    {
+      "key": "chibpcan_pct",
+      "cell": "Table 2/cancellation/hibp",
+      "rendered": "90.6%"
+    },
+    {
+      "key": "hfi30",
+      "cell": "Table3 D/E6",
+      "rendered": "0.981"
+    },
+    {
+      "key": "hfibin",
+      "cell": "Table3 D/E7",
+      "rendered": "0.981"
+    },
+    {
+      "key": "wfi30",
+      "cell": "Table3 D/E8",
+      "rendered": "0.973"
+    },
+    {
+      "key": "wfibin",
+      "cell": "Table3 D/E9",
+      "rendered": "0.971"
+    },
+    {
+      "key": "cfi30",
+      "cell": "Table3 D/E10",
+      "rendered": "1.151"
+    },
+    {
+      "key": "cfibin",
+      "cell": "Table3 D/E11",
+      "rendered": "1.108"
+    },
+    {
+      "key": "proxy5_pct",
+      "cell": "Figure S2A/proxy status unknown/W5",
+      "rendered": "90.4%"
+    },
+    {
+      "key": "proxy6_pct",
+      "cell": "Figure S2A/proxy status unknown/W6",
+      "rendered": "91.2%"
+    }
+  ],
+  "publication_table_readback": {
+    "Table1_baseline_characteristics": {
+      "checked_numeric_values": 588,
+      "maximum_absolute_rounding_difference": 0.0004999999999999727,
+      "docx_xlsx_cells_identical": true
+    },
+    "Table2_mortality_distortion_shapley": {
+      "checked_numeric_values": 478,
+      "maximum_absolute_rounding_difference": 0.0004998170679050007,
+      "docx_xlsx_cells_identical": true
+    },
+    "Table3_nonfatal_and_sensitivity_summary": {
+      "checked_numeric_values": 374,
+      "maximum_absolute_rounding_difference": 0.0004937252964349881,
+      "docx_xlsx_cells_identical": true
+    }
+  },
+  "maximum_display_normalized_difference": 0,
+  "raw_rounding_difference_by_key": {
+    "hlungr": 0.0001651005925900062,
+    "ehibphi": 0.00037342552285002384,
+    "hlunghi": 1.918407294998481e-05,
+    "hevent": 0.00035456470135497575,
+    "bmin": 0.00017145701804410773,
+    "ehibpdn": 0.0003286236418700017,
+    "cut": 0.0,
+    "hfi30": 0.0003676998254650288,
+    "cfollowup_waves": 0.00047603954342601007,
+    "wfibin": 0.00015539254154395277,
+    "M": 0.0,
+    "wevent": 0.00026907870838943637,
+    "runs": 0.0,
+    "ehibplo": 0.00011938285221801959,
+    "hrsIter": 0.0,
+    "chibpcan_pct": 2.6446985273542722e-05,
+    "csurvivorRate": 0.00032961260669733816,
+    "csurvivorbackflag_any": 0.0,
+    "wlungr": 0.0001761721533000138,
+    "ehibpharm": 0.0002565544627299854,
+    "timeStart": 0.0,
+    "hsurvivorbackflag_any": 0.0,
+    "hlow": 0.0,
+    "hfollowup_waves": 0.0002190973256177564,
+    "ecancrhi": 0.00031558898996997264,
+    "cevent": 0.000319900851254884,
+    "line0": 0.0,
+    "chibpup": 0.00026655247617700384,
+    "line1": 0.0,
+    "hcomp": 0.00029230740820485046,
+    "required": 0.0,
+    "cheartcan_pct": 0.00011077006586202032,
+    "wall_f6": 0.00032384813351016284,
+    "wrong": 0.0,
+    "wcomp": 0.00017919205219008028,
+    "hexup": 0.0,
+    "extmin": 0.0,
+    "ncomb": 0.0,
+    "wearlybackflag_any": 0.0,
+    "cfg": 0.0001383171650299886,
+    "wearlyRate": 0.0,
+    "cearlyhigher": 0.0,
+    "hchi": 0.0,
+    "c45N": 0.0,
+    "wearlypos": 0.0,
+    "conf": 0.0,
+    "hMinRHR": 2.702746589000604e-05,
+    "wchi": 0.0,
+    "cearlyRate": 0.0,
+    "fitConditions": 0.0,
+    "wfollowup_waves": 0.00019588176695095605,
+    "hfibin": 0.00046361864444854906,
+    "cearlyknown8": 0.0,
+    "ccancrr": 2.60050501899034e-05,
+    "rhat": 0.00011328159559997886,
+    "hall_f6": 1.935207842507225e-05,
+    "charls_w1_2011_extdead": 0.0,
+    "wlunghi": 0.0004315752891699276,
+    "fithrs_w10": 0.00010380514902985638,
+    "ecancrlo": 0.0003686716650099786,
+    "proxy6_pct": 0.00014317673378072548,
+    "wfg": 0.0004389448017874109,
+    "ek2": 0.00039589202240897237,
+    "wearlyhigher": 0.0,
+    "ehibpref": 0.0004869037829500211,
+    "timeMiddle": 0.0,
+    "line2": 0.0,
+    "wlungharm": 0.0002554532542500265,
+    "wexup": 0.0,
+    "line3": 0.0,
+    "ccancrhi": 0.0004247354488500221,
+    "fitcharls_w1": 0.00044453914748604495,
+    "cfi30": 0.0003409545587249596,
+    "missed": 0.0,
+    "ehibpex": 0.0003323723243600085,
+    "chigh": 0.0,
+    "simN": 0.0,
+    "wN": 0.0,
+    "hsurvivorRate": 1.1916134546735568e-05,
+    "hearlypos": 0.0,
+    "cfibin": 0.00039096494350499,
+    "offmax": 0.0,
+    "hMaxRHR": 0.0001651005925900062,
+    "hearlyhigher": 0.0,
+    "ek3": 1.0499748400061293e-05,
+    "cN": 0.0,
+    "bugN": 0.0,
+    "prev": 0.0,
+    "wMinRHR": 0.0004255928956999888,
+    "hearlyknown8": 0.0,
+    "nshared": 0.0,
+    "agemin": 0.0,
+    "B": 0.0,
+    "timeLate": 0.0,
+    "items": 0.0,
+    "strictFI": 0.0,
+    "wMaxRHR": 0.0001761721533000138,
+    "wlungref": 0.00019840889018007957,
+    "charlsIter": 0.0,
+    "wsurvivorknown8": 0.0,
+    "hrsDepCut": 0.0,
+    "bmax": 0.00012856469691002737,
+    "ek1": 0.00015181498740979293,
+    "checks": 0.0,
+    "wlunglo": 0.0003374192228298156,
+    "chibpr": 4.829169505993214e-05,
+    "hlunglo": 0.00032344527886007945,
+    "hfg": 0.0001867493920040264,
+    "threshold": 0.0,
+    "wearlyknown8": 0.0,
+    "ehibpup": 0.00011849979956300022,
+    "charls_w1_2011dead": 0.0,
+    "ccancrlo": 0.00041771750423014176,
+    "ccomp": 0.00023308101622498967,
+    "wfi30": 0.0002539017725545767,
+    "hearlyRate": 0.0001867572156196949,
+    "charlsDepCut": 0.0,
+    "hsurvivorknown8": 0.0,
+    "wsurvivorRate": 0.00048422080034704607,
+    "hN": 0.0,
+    "ecancrr": 0.00015347241495011765,
+    "csurvivorknown8": 0.0,
+    "ehibpr": 0.00021085633760020706,
+    "truehr": 0.0,
+    "offmin": 0.0,
+    "proxy5_pct": 2.08877284595399e-05,
+    "chibpdn": 0.0002902636831610128,
+    "extmax": 0.0,
+    "wlow": 0.0,
+    "cearlybackflag_any": 0.0,
+    "wsurvivorbackflag_any": 0.0,
+    "hearlybackflag_any": 0.0
+  },
+  "maximum_raw_rounding_difference": 0.0004869037829500211,
+  "percentage_rounding_difference_in_percentage_points": {
+    "chibpcan_pct": 0.002644698527348055,
+    "csurvivorRate": 0.0329612606697296,
+    "cheartcan_pct": 0.011077006586205584,
+    "wearlyRate": 0.0,
+    "cearlyRate": 0.0,
+    "proxy6_pct": 0.014317673378073437,
+    "hsurvivorRate": 0.001191613454674112,
+    "hearlyRate": 0.018675721561969505,
+    "wsurvivorRate": 0.04842208003470461,
+    "proxy5_pct": 0.0020887728459513255
+  },
+  "percentage_rounding_rule": "Compare the full one-decimal percentage string with the table or figure. Raw differences use the source proportion scale; percentage-point differences are recorded separately.",
+  "non_result_numbers": "Release calendar years, figure/table/checklist indices, variable syntax, field codes, cited publication years and title-page word counts are structural. Box 1 uses the reader-facing manuscript checklist template; it contains coding examples and no effect estimates."
+}

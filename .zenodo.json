@@ -1,0 +1,52 @@
+{
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/leipeng3255-commits/hrs-charls-baseline-revision-audit/releases/tag/v1.0.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Retrospective Revision of Baseline Chronic Diseases Using Future Waves Distorts Mortality and Disability Risk Estimates: A Cross-National Methodological Audit of RAND HRS and Harmonized CHARLS",
+  "description": "Software and synthetic tests for a cross-national audit of retrospective revision of baseline disease histories and associations with mortality and disability. This work was supported by the Natural Science Key Project of the Education Department of Anhui Province (Grant No. 2024AH051807), the Doctoral Scientific Research Foundation of Suzhou University (Grant No. 2021BSK021), the National College Students' Innovation and Entrepreneurship Training Program (Grant No. 202610379020), the Provincial College Students' Innovation and Entrepreneurship Training Program (Grant No. S202610379082), and the Anhui Provincial Health Science and Technology Project (Grant No. AHWJ2024Aa20059). The funders had no role in the study design, data analysis, interpretation, manuscript preparation, or decision to submit the article for publication.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Peng, Lei",
+      "affiliation": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China"
+    },
+    {
+      "name": "Liu, Xinxin",
+      "affiliation": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China"
+    },
+    {
+      "name": "Li, Wanrong",
+      "affiliation": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China"
+    },
+    {
+      "name": "Zhao, Fang",
+      "affiliation": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China"
+    },
+    {
+      "name": "Zhang, Xingtao",
+      "affiliation": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China"
+    },
+    {
+      "name": "Chen, Jun",
+      "affiliation": "School of Life Sciences and Food Health, Suzhou University, Suzhou 234000, Anhui, China"
+    },
+    {
+      "name": "Guo, Zhiguo",
+      "affiliation": "Suzhou Municipal Hospital of Anhui Province, Suzhou 234000, Anhui, China"
+    }
+  ],
+  "keywords": [
+    "longitudinal cohorts",
+    "information bias",
+    "harmonization",
+    "survival analysis",
+    "competing risks",
+    "reproducibility"
+  ]
+}
